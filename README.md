@@ -205,6 +205,7 @@ Tools and projects I use, organized by category.
 - [Remotion](https://github.com/remotion-dev/remotion) — Create videos programmatically with React.
 - [Remotion Skills](https://github.com/remotion-dev/skills) — Teach coding agents how to build Remotion videos.
 - [Replicad](https://github.com/sgenoud/replicad) — Build 3D CAD models with code in the browser.
+- [Rescript](https://github.com/wassgha/rescript) — Cut video and audio offline by editing the transcript.
 - [Three.js](https://github.com/mrdoob/three.js) — Build real-time 3D graphics for the web. · recommended ×2
 - [Voicebox](https://github.com/jamiepine/voicebox) — Clone voices, dictate text, and create AI speech.
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) — Clone voices and dub videos on your own computer.
