@@ -60,6 +60,7 @@ Tools and projects I use, organized by category.
 - [Reanimate](https://github.com/NiazMorshed2007/reanimate) — Reverse-engineer any animation and rebuild it frame by frame.
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill) — Rebuild apps with Claude skills for research, development, and testing.
 - [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) — Guide coding agents to find and verify security vulnerabilities. · recommended ×2
+- [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Score agent skills out of 100 and test their real impact.
 - [Skills CLI](https://github.com/vercel-labs/skills) — Install and manage agent skills across coding agents.
 - [SkillSpector](https://github.com/nvidia/skillspector) — Scan agent skills for security risks before installing them.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) — Enhance Claude Code with specialized commands and workflows.
