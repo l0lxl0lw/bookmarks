@@ -109,6 +109,7 @@ Tools and projects I use, organized by category.
 ## Agent Coordination
 
 - [CrewAI](https://github.com/crewAIInc/crewAI) — Build teams of AI agents that work together.
+- [Harness2](https://github.com/google-research/harness2) — Optimize AI agent harnesses through recursive self-improvement.
 - [Maestro](https://github.com/RunMaestro/Maestro) — Coordinate AI agents from one command center.
 - [Mission Control (Builderz)](https://github.com/builderz-labs/mission-control) — Assign agent tasks, review runs, and track spending.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Coordinate teams of agents in Claude Code.
@@ -229,7 +230,7 @@ Tools and projects I use, organized by category.
 - [MiroFish](https://github.com/666ghj/MiroFish) — Explore possible outcomes through simulations with AI agents.
 - [OpenSEO](https://github.com/every-app/open-seo) — Research keywords, track rankings, and audit websites with AI agents.
 - [Postiz](https://github.com/gitroomhq/postiz-app) — Schedule and publish social media posts.
-- [REM](https://github.com/dansugc/reverse-engineer-marketing) — Reverse-engineer any company's marketing from one link.
+- [REM](https://github.com/dansugc/reverse-engineer-marketing) — Reverse-engineer any company's marketing from one link. · recommended ×2
 - [Roast Room](https://github.com/nateherkai/roast-room) — Have AI advisors debate your business decisions in Claude Code.
 
 ## Security & Testing
