@@ -49,6 +49,7 @@ Tools and projects I use, organized by category.
 - [Motion Skills](https://github.com/iart-ai/motion-skills) — Teach coding agents to make motion graphics and animation.
 - [MotionClone](https://github.com/blixvip/MotionClone) — Rebuild reference videos as editable motion-graphics projects.
 - [OpenCodeReview](https://github.com/alibaba/open-code-review) — Review code diffs with an AI agent, line by line.
+- [Open Lovable](https://github.com/firecrawl/open-lovable) — Clone any website into a modern React app.
 - [OpenMotion](https://github.com/nexu-io/openmotion) — Reverse-engineer any video into editable motion graphics. · recommended ×2
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) — Define what to build before asking AI to code.
 - [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) — Copy-ready prompts for Claude code-rendered videos.
@@ -92,6 +93,7 @@ Tools and projects I use, organized by category.
 
 ### Codebase Understanding
 
+- [Craft Anything](https://github.com/storytold/craft-anything) — Study any app, site, or game and rebuild it.
 - [Graphify](https://github.com/graphify-labs/graphify) — Map how your code and docs connect.
 - [REA](https://github.com/morluto/rea) — Reverse engineer apps and binaries with AI agents.
 - [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) — Map any codebase as a searchable knowledge graph.
@@ -114,7 +116,7 @@ Tools and projects I use, organized by category.
 - [Mission Control (Builderz)](https://github.com/builderz-labs/mission-control) — Assign agent tasks, review runs, and track spending.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Coordinate teams of agents in Claude Code.
 - [OpenClaw Mission Control](https://github.com/abhi1693/openclaw-mission-control) — Manage agent tasks and teamwork through OpenClaw Gateway.
-- [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app.
+- [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×2
 - [Rerun](https://github.com/rerun-build/rerun) — Hire AI coworkers that run your work for you.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Coordinate agent teams and automated workflows.
 
@@ -179,7 +181,7 @@ Tools and projects I use, organized by category.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Transcribe speech into captions four times faster than Whisper.
 - [Filament](https://github.com/google/filament) — Render realistic 3D graphics on phones, desktops, and the web.
 - [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) — Replace video subjects with AI while preserving original audio.
-- [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×2
+- [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×3
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) — Run an Instagram account with thirteen Claude skills. · recommended ×2
 - [Instant Meshes](https://github.com/wjakob/instant-meshes) — Turn dense triangle meshes into clean quad meshes automatically.
 - [Jolt Physics](https://github.com/jrouwe/JoltPhysics) — Simulate rigid-body physics and collisions in games and VR.
@@ -220,14 +222,17 @@ Tools and projects I use, organized by category.
 ## Business & Marketing
 
 - [Career-Ops](https://github.com/career-ops-hq/career-ops) — Search jobs, tailor your resume, and prep interviews.
+- [Chatwoot](https://github.com/chatwoot/chatwoot) — Answer customer chats with AI across every channel.
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) — Run full SEO audits inside Claude Code. · recommended ×2
 - [Google Maps Scraper Kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Export Google Maps business leads and contact details to CSV.
 - [Harvey](https://github.com/ethanplusai/harvey) — Find sales prospects, draft outreach emails, and handle replies.
+- [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — Send invoices, quotes, and track payments automatically.
 - [jev-seo](https://github.com/AgriciDaniel/jev-seo) — Audit any website's SEO from one URL.
 - [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) — Draft LinkedIn posts, comments, and content plans with AI agents.
 - [Marketing Skills](https://github.com/coreyhaines31/marketingskills) — Give agents skills for copywriting, SEO, and growth.
 - [Minimalist Entrepreneur Skills](https://github.com/slavingia/skills) — Use Claude Code skills to validate, launch, and grow businesses.
 - [MiroFish](https://github.com/666ghj/MiroFish) — Explore possible outcomes through simulations with AI agents.
+- [Odoo](https://github.com/odoo/odoo) — Run CRM, sales, accounting, and inventory in one suite.
 - [OpenSEO](https://github.com/every-app/open-seo) — Research keywords, track rankings, and audit websites with AI agents.
 - [Postiz](https://github.com/gitroomhq/postiz-app) — Schedule and publish social media posts.
 - [REM](https://github.com/dansugc/reverse-engineer-marketing) — Reverse-engineer any company's marketing from one link. · recommended ×2
