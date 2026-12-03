@@ -60,7 +60,7 @@ Tools and projects I use, organized by category.
 - [rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video shot by shot to remake it.
 - [Reanimate](https://github.com/NiazMorshed2007/reanimate) — Reverse-engineer any animation and rebuild it frame by frame.
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill) — Rebuild apps with Claude skills for research, development, and testing.
-- [Rust Anything](https://github.com/erkamyaman/rust-anything) — Migrate your app to Rust and check it still behaves the same.
+- [Rust Anything](https://github.com/erkamyaman/rust-anything) — Migrate your app to Rust and check it still behaves the same. · recommended ×2
 - [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) — Guide coding agents to find and verify security vulnerabilities. · recommended ×2
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Score agent skills out of 100 and test their real impact.
 - [Skills CLI](https://github.com/vercel-labs/skills) — Install and manage agent skills across coding agents.
