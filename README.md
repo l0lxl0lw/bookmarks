@@ -223,13 +223,15 @@ Tools and projects I use, organized by category.
 
 - [Career-Ops](https://github.com/career-ops-hq/career-ops) — Search jobs, tailor your resume, and prep interviews.
 - [Chatwoot](https://github.com/chatwoot/chatwoot) — Answer customer chats with AI across every channel.
-- [Claude SEO](https://github.com/AgriciDaniel/claude-seo) — Run full SEO audits inside Claude Code. · recommended ×2
+- [Claude Blog](https://github.com/AgriciDaniel/claude-blog) — Write researched, reviewed blog posts with Claude Code.
+- [Claude SEO](https://github.com/AgriciDaniel/claude-seo) — Run full SEO audits inside Claude Code. · recommended ×3
+- [Founder Skill](https://github.com/Jakeschincariol/founder-skill) — Test a business idea before launch with AI advisors.
 - [Google Maps Scraper Kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Export Google Maps business leads and contact details to CSV.
 - [Harvey](https://github.com/ethanplusai/harvey) — Find sales prospects, draft outreach emails, and handle replies.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — Send invoices, quotes, and track payments automatically.
 - [jev-seo](https://github.com/AgriciDaniel/jev-seo) — Audit any website's SEO from one URL.
 - [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) — Draft LinkedIn posts, comments, and content plans with AI agents.
-- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) — Give agents skills for copywriting, SEO, and growth.
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) — Give agents skills for copywriting, SEO, and growth. · recommended ×2
 - [Minimalist Entrepreneur Skills](https://github.com/slavingia/skills) — Use Claude Code skills to validate, launch, and grow businesses.
 - [MiroFish](https://github.com/666ghj/MiroFish) — Explore possible outcomes through simulations with AI agents.
 - [Odoo](https://github.com/odoo/odoo) — Run CRM, sales, accounting, and inventory in one suite.
@@ -237,6 +239,7 @@ Tools and projects I use, organized by category.
 - [Postiz](https://github.com/gitroomhq/postiz-app) — Schedule and publish social media posts.
 - [REM](https://github.com/dansugc/reverse-engineer-marketing) — Reverse-engineer any company's marketing from one link. · recommended ×2
 - [Roast Room](https://github.com/nateherkai/roast-room) — Have AI advisors debate your business decisions in Claude Code.
+- [Social Media Skills](https://github.com/charlie947/social-media-skills) — Write LinkedIn posts and Reels scripts in your voice.
 
 ## Security & Testing
 
