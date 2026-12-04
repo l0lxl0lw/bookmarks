@@ -22,6 +22,7 @@ Tools and projects I use, organized by category.
 
 ### Agent Skills & Workflows
 
+- [ADHD Skill](https://github.com/UditAkhourii/adhd) — Get coding agents to explore many ideas before deciding.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) — Choose specialist agents for development, design, and marketing tasks.
 - [Agent Skills](https://github.com/addyosmani/agent-skills) — Guide AI agents through spec, build, test, and ship.
 - [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) — Guide Claude Code to avoid common coding mistakes.
