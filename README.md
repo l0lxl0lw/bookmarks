@@ -67,6 +67,7 @@ Tools and projects I use, organized by category.
 - [Skills CLI](https://github.com/vercel-labs/skills) — Install and manage agent skills across coding agents.
 - [SkillSpector](https://github.com/nvidia/skillspector) — Scan agent skills for security risks before installing them.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) — Enhance Claude Code with specialized commands and workflows.
+- [Superpowers](https://github.com/obra/superpowers) — Give your coding agent a senior engineer's workflow with subagents.
 - [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) — Give Claude Code current, verified Three.js knowledge.
 - [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) — Cinematic product promos with Remotion and shot recipes.
 
@@ -117,7 +118,7 @@ Tools and projects I use, organized by category.
 - [Mission Control (Builderz)](https://github.com/builderz-labs/mission-control) — Assign agent tasks, review runs, and track spending.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Coordinate teams of agents in Claude Code.
 - [OpenClaw Mission Control](https://github.com/abhi1693/openclaw-mission-control) — Manage agent tasks and teamwork through OpenClaw Gateway.
-- [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×2
+- [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×3
 - [Rerun](https://github.com/rerun-build/rerun) — Hire AI coworkers that run your work for you.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Coordinate agent teams and automated workflows.
 
@@ -156,12 +157,12 @@ Tools and projects I use, organized by category.
 - [Archify](https://github.com/tt-a1i/archify) — Turn ideas and code into interactive diagrams.
 - [Astryx](https://github.com/meta/astryx) — Build interfaces with Meta's customizable, agent-ready design system.
 - [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — Give coding agents design guides inspired by popular brands.
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — Draw clean editorial diagrams as HTML and SVG.
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — Draw clean editorial diagrams as HTML and SVG. · recommended ×2
 - [draw.io](https://github.com/jgraph/drawio) — Create and edit diagrams in your browser.
 - [Emil Kowalski Skills](https://github.com/emilkowalski/skills) — Teach coding agents animation and design judgment.
 - [Hairline](https://github.com/lucasmarkes/hairline) — Add interactive isometric line animations to websites.
 - [Hallmark](https://github.com/Nutlope/hallmark) — Guide coding agents to design pages that avoid AI-generated looks.
-- [Humanizer](https://github.com/blader/humanizer) — Rewrite text to remove common signs of AI writing.
+- [Humanizer](https://github.com/blader/humanizer) — Rewrite text to remove common signs of AI writing. · recommended ×2
 - [Impeccable](https://github.com/pbakaus/impeccable) — Guide coding agents to create better user interfaces.
 - [OpenDesign](https://github.com/nexu-io/open-design) — Create and refine prototypes with AI agents and your team.
 - [PPT Master](https://github.com/hugohe3/ppt-master) — Turn documents into native editable PowerPoint decks.
@@ -177,7 +178,7 @@ Tools and projects I use, organized by category.
 - [Blender Skills](https://github.com/arjun988/blender-skills) — Teach coding agents to create 3D art in Blender. · recommended ×2
 - [Blender](https://github.com/blender/blender) — Free open-source 3D creation suite for animation. · recommended ×2
 - [CadQuery](https://github.com/CadQuery/cadquery) — Build parametric 3D CAD models with Python scripts.
-- [Chatterbox](https://github.com/resemble-ai/chatterbox) — Turn text into voiceovers with open-source speech models.
+- [Chatterbox](https://github.com/resemble-ai/chatterbox) — Turn text into voiceovers with open-source speech models. · recommended ×2
 - [Drei](https://github.com/pmndrs/drei) — Add ready-made helpers for React Three Fiber scenes.
 - [earshot](https://github.com/Leonxlnx/earshot) — Let coding agents analyze, review, and create sound locally.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Transcribe speech into captions four times faster than Whisper.
@@ -185,7 +186,8 @@ Tools and projects I use, organized by category.
 - [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) — Replace video subjects with AI while preserving original audio.
 - [gifenc](https://github.com/mattdesl/gifenc) — Fast GIF encoder in JavaScript for exporting your animations.
 - [Godot](https://github.com/godotengine/godot) — Open-source 2D and 3D game engine with a built-in animation player.
-- [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×3
+- [Handy](https://github.com/cjpais/Handy) — Free open-source dictation app that runs speech-to-text locally.
+- [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×4
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) — Run an Instagram account with thirteen Claude skills. · recommended ×2
 - [Instant Meshes](https://github.com/wjakob/instant-meshes) — Turn dense triangle meshes into clean quad meshes automatically.
 - [Jolt Physics](https://github.com/jrouwe/JoltPhysics) — Simulate rigid-body physics and collisions in games and VR.
@@ -207,7 +209,7 @@ Tools and projects I use, organized by category.
 - [Ola](https://github.com/franciscop/ola) — Transitions numbers smoothly over time instead of jumping.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Generate images and videos in a self-hosted studio.
 - [Open3D](https://github.com/isl-org/Open3D) — Process and visualize 3D data in C++ and Python.
-- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — Turn your coding agent into a video studio.
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — Turn your coding agent into a video studio. · recommended ×2
 - [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) — Exchange 3D scene descriptions between graphics applications.
 - [Openverse](https://github.com/wordpress/openverse) — Search openly licensed images and audio for projects.
 - [Photoshoot](https://github.com/ralksta/ComfyUI-Photoshoot) — Shoot a whole photo series of one consistent person.
@@ -231,7 +233,7 @@ Tools and projects I use, organized by category.
 - [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover) — Remove AI watermarks from content you own.
 - [Whisper](https://github.com/openai/whisper) — Transcribe speech into text with OpenAI's recognition model.
 - [YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill) — Plan YouTube videos, write scripts, and analyze audience retention.
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Download audio and video from YouTube and thousands more.
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — Download audio and video from YouTube and thousands more. · recommended ×2
 
 ## Business & Marketing
 
@@ -267,6 +269,7 @@ Tools and projects I use, organized by category.
 
 - [BitNet](https://github.com/microsoft/BitNet) — Run 1-bit language models with an optimized inference framework.
 - [DeepInfer](https://github.com/deepseek-ai/DeepInfer) — Run DeepSeek models fast at large scale.
+- [Ollama](https://github.com/ollama/ollama) — Run AI models like DeepSeek and Qwen on your own laptop.
 
 ## Learning & Reference
 
