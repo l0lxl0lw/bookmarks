@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: 219a13d9c4bc2cd060858cb19789145f388423c1)
 # Bookmarks
 
 Tools and projects I use, organized by category.
@@ -90,6 +91,7 @@ Tools and projects I use, organized by category.
 - [Claude Code Router](https://github.com/musistudio/claude-code-router) — Route Claude Code requests across models and providers.
 - [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) — Browse Anthropic's official directory of Claude Code plugins.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) — Add workplace tools and workflows to Claude Cowork.
+- [Lot Map](https://github.com/alexeyw/lot-map) — Live map showing Claude Code tool calls beside chat.
 - [MCP Compass](https://github.com/liuyoshio/mcp-compass) — Discover and recommend MCP servers for your agents.
 - [MCP Installer](https://github.com/anaisbetts/mcp-installer) — Install MCP servers into Claude with one command.
 
