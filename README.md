@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: b3238060b591fe8e7f45437ee8c76af89a648fe0)
 successfully downloaded text file (SHA: 219a13d9c4bc2cd060858cb19789145f388423c1)
 # Bookmarks
 
@@ -59,6 +60,7 @@ Tools and projects I use, organized by category.
 - [Plannotator](https://github.com/backnotprop/plannotator) — Annotate your agent's plans and send feedback back.
 - [raea](https://github.com/shinyobjectz/raea) — Tell your AI what to make — videos, 3D, and games.
 - [Ralph Claude Code](https://github.com/frankbria/ralph-claude-code) — Run Claude Code in a loop until tasks finish.
+- [Ratchet](https://github.com/itsthecsguy/ratchet) — Typecheck agent skills and enforce guardrails at tool-call time.
 - [rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video shot by shot to remake it.
 - [Reanimate](https://github.com/NiazMorshed2007/reanimate) — Reverse-engineer any animation and rebuild it frame by frame.
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill) — Rebuild apps with Claude skills for research, development, and testing.
