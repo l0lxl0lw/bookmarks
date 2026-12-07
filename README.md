@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: 219a13d9c4bc2cd060858cb19789145f388423c1)
 # Bookmarks
 
 Tools and projects I use, organized by category.
@@ -18,7 +17,7 @@ Tools and projects I use, organized by category.
 - [OpenDevin](https://github.com/OpenDevin/OpenDevin) — Run an open platform of AI software-engineer agents.
 - [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) — Let AI run code on your computer to complete tasks.
 - [OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Chat with a team of AI agents, each with its own computer.
-- [Orca](https://github.com/stablyai/orca) — Run multiple coding agents in one workspace.
+- [Orca](https://github.com/stablyai/orca) — Run multiple coding agents in one workspace. · recommended ×2
 - [T3 Code](https://github.com/pingdotgg/t3code) — Control Claude Code and other agents from your phone.
 
 ### Agent Skills & Workflows
@@ -69,8 +68,9 @@ Tools and projects I use, organized by category.
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Score agent skills out of 100 and test their real impact.
 - [Skills CLI](https://github.com/vercel-labs/skills) — Install and manage agent skills across coding agents.
 - [SkillSpector](https://github.com/nvidia/skillspector) — Scan agent skills for security risks before installing them.
+- [Stitch Skills](https://github.com/google-labs-code/stitch-skills) — Use Google Stitch designs in coding agents via official skills.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) — Enhance Claude Code with specialized commands and workflows.
-- [Superpowers](https://github.com/obra/superpowers) — Give your coding agent a senior engineer's workflow with subagents.
+- [Superpowers](https://github.com/obra/superpowers) — Give your coding agent a senior engineer's workflow with subagents. · recommended ×2
 - [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) — Give Claude Code current, verified Three.js knowledge.
 - [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) — Cinematic product promos with Remotion and shot recipes.
 
@@ -92,6 +92,7 @@ Tools and projects I use, organized by category.
 - [Claude Code Mods](https://github.com/nateherkai/claude-code-mods) — Add cache, recording, goal, and collision mods to Claude Code.
 - [Claude Code Router](https://github.com/musistudio/claude-code-router) — Route Claude Code requests across models and providers.
 - [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) — Browse Anthropic's official directory of Claude Code plugins.
+- [Cursor Plugins](https://github.com/cursor/plugins) — Official Cursor plugins for popular developer tools and frameworks.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) — Add workplace tools and workflows to Claude Cowork.
 - [Lot Map](https://github.com/alexeyw/lot-map) — Live map showing Claude Code tool calls beside chat.
 - [MCP Compass](https://github.com/liuyoshio/mcp-compass) — Discover and recommend MCP servers for your agents.
@@ -145,7 +146,7 @@ Tools and projects I use, organized by category.
 - [Agent Browser](https://github.com/vercel-labs/agent-browser) — Let AI agents open pages and click elements from the shell. · recommended ×2
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) — Let AI agents search and read websites and social platforms.
 - [Camofox Browser](https://github.com/jo-inc/camofox-browser) — Give AI agents a browser built for web automation.
-- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Create command-line tools so agents can operate software.
+- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Create command-line tools so agents can operate software. · recommended ×2
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) — Use Google Workspace apps from the command line.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) — Open-source headless browser for AI agents, built in Rust. · recommended ×2
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) — Extract website data using AI and Python.
@@ -154,17 +155,18 @@ Tools and projects I use, organized by category.
 ## Data & Forecasting
 
 - [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) — Research stocks, track investments, and explore financial markets.
-- [Last 30 Days](https://github.com/mvanhorn/last30days-skill) — Research any topic across Reddit, X, and YouTube.
+- [Last 30 Days](https://github.com/mvanhorn/last30days-skill) — Research any topic across Reddit, X, and YouTube. · recommended ×2
 - [TimesFM](https://github.com/google-research/timesfm) — Forecast time-series data with pretrained models from Google Research.
 - [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — Use an AI agent to research stocks, backtest strategies, simulate trades.
 
 ## Design & Writing
 
+- [AFFiNE](https://github.com/toeverything/AFFiNE) — Open-source workspace combining docs, planning, and whiteboards.
 - [AI Design Skills](https://github.com/elayadesign/ai-design-skills) — Guide coding agents to build landing pages and Figma designs.
 - [Archify](https://github.com/tt-a1i/archify) — Turn ideas and code into interactive diagrams.
 - [Astryx](https://github.com/meta/astryx) — Build interfaces with Meta's customizable, agent-ready design system.
-- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — Give coding agents design guides inspired by popular brands.
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — Draw clean editorial diagrams as HTML and SVG. · recommended ×2
+- [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — Give coding agents design guides inspired by popular brands. · recommended ×2
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — Draw clean editorial diagrams as HTML and SVG. · recommended ×3
 - [draw.io](https://github.com/jgraph/drawio) — Create and edit diagrams in your browser.
 - [Emil Kowalski Skills](https://github.com/emilkowalski/skills) — Teach coding agents animation and design judgment.
 - [Hairline](https://github.com/lucasmarkes/hairline) — Add interactive isometric line animations to websites.
@@ -181,6 +183,7 @@ Tools and projects I use, organized by category.
 ## Audio, Images & Video
 
 - [Anime.js](https://github.com/juliangarnier/anime) — Lightweight engine for CSS, SVG and DOM animation with staggering.
+- [AutoClip](https://github.com/zhouxiaoka/autoclip) — Cut long videos into captioned Shorts locally, no subscription.
 - [Babylon.js](https://github.com/BabylonJS/Babylon.js) — Build web games and 3D scenes with JavaScript. · recommended ×2
 - [Blender Skills](https://github.com/arjun988/blender-skills) — Teach coding agents to create 3D art in Blender. · recommended ×2
 - [Blender](https://github.com/blender/blender) — Free open-source 3D creation suite for animation. · recommended ×2
@@ -190,6 +193,7 @@ Tools and projects I use, organized by category.
 - [earshot](https://github.com/Leonxlnx/earshot) — Let coding agents analyze, review, and create sound locally.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Transcribe speech into captions four times faster than Whisper.
 - [Filament](https://github.com/google/filament) — Render realistic 3D graphics on phones, desktops, and the web.
+- [Forma](https://github.com/wrong-nebula/forma) — 1.7MB headless 3D modeling engine built for AI agents.
 - [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) — Replace video subjects with AI while preserving original audio.
 - [gifenc](https://github.com/mattdesl/gifenc) — Fast GIF encoder in JavaScript for exporting your animations.
 - [Godot](https://github.com/godotengine/godot) — Open-source 2D and 3D game engine with a built-in animation player.
