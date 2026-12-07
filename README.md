@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: b3238060b591fe8e7f45437ee8c76af89a648fe0)
 successfully downloaded text file (SHA: 219a13d9c4bc2cd060858cb19789145f388423c1)
 # Bookmarks
 
@@ -33,6 +32,7 @@ Tools and projects I use, organized by category.
 - [Awesome Opus 5-5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) — Viral Claude Opus videos with prompts behind them.
 - [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — Plan and build software with structured AI workflows.
 - [Caveman](https://github.com/JuliusBrussee/caveman) — Reduce agent response length with stripped-down language.
+- [Claude Ads](https://github.com/AgriciDaniel/claude-ads) — Manage and audit ad campaigns across 12 platforms.
 - [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) — Make viral animated story shorts with Claude Code.
 - [Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase) — Hand-painted cartoon animation starter kit for Claude.
 - [Claude Shorts](https://github.com/AgriciDaniel/claude-shorts) — Turn long videos into captioned vertical Shorts automatically.
@@ -144,6 +144,7 @@ Tools and projects I use, organized by category.
 
 - [Agent Browser](https://github.com/vercel-labs/agent-browser) — Let AI agents open pages and click elements from the shell. · recommended ×2
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) — Let AI agents search and read websites and social platforms.
+- [Camofox Browser](https://github.com/jo-inc/camofox-browser) — Give AI agents a browser built for web automation.
 - [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Create command-line tools so agents can operate software.
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) — Use Google Workspace apps from the command line.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) — Open-source headless browser for AI agents, built in Rust. · recommended ×2
@@ -152,8 +153,10 @@ Tools and projects I use, organized by category.
 
 ## Data & Forecasting
 
+- [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) — Research stocks, track investments, and explore financial markets.
 - [Last 30 Days](https://github.com/mvanhorn/last30days-skill) — Research any topic across Reddit, X, and YouTube.
 - [TimesFM](https://github.com/google-research/timesfm) — Forecast time-series data with pretrained models from Google Research.
+- [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — Use an AI agent to research stocks, backtest strategies, simulate trades.
 
 ## Design & Writing
 
@@ -191,7 +194,7 @@ Tools and projects I use, organized by category.
 - [gifenc](https://github.com/mattdesl/gifenc) — Fast GIF encoder in JavaScript for exporting your animations.
 - [Godot](https://github.com/godotengine/godot) — Open-source 2D and 3D game engine with a built-in animation player.
 - [Handy](https://github.com/cjpais/Handy) — Free open-source dictation app that runs speech-to-text locally.
-- [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×4
+- [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×5
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) — Run an Instagram account with thirteen Claude skills. · recommended ×2
 - [Instant Meshes](https://github.com/wjakob/instant-meshes) — Turn dense triangle meshes into clean quad meshes automatically.
 - [Jolt Physics](https://github.com/jrouwe/JoltPhysics) — Simulate rigid-body physics and collisions in games and VR.
@@ -211,7 +214,7 @@ Tools and projects I use, organized by category.
 - [motiscope](https://github.com/KumarSashank/motiscope) — Recreate web animations from a screen recording.
 - [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio) — Create 3D scenes from photos with neural radiance fields.
 - [Ola](https://github.com/franciscop/ola) — Transitions numbers smoothly over time instead of jumping.
-- [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Generate images and videos in a self-hosted studio.
+- [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Generate images and videos in a self-hosted studio. · recommended ×2
 - [Open3D](https://github.com/isl-org/Open3D) — Process and visualize 3D data in C++ and Python.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — Turn your coding agent into a video studio. · recommended ×2
 - [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) — Exchange 3D scene descriptions between graphics applications.
