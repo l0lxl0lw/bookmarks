@@ -1,4 +1,3 @@
-# Bookmarks
 
 Tools and projects I use, organized by category.
 
@@ -118,6 +117,7 @@ Tools and projects I use, organized by category.
 ## Agent Coordination
 
 - [CrewAI](https://github.com/crewAIInc/crewAI) — Build teams of AI agents that work together.
+- [Don't Be Michael](https://github.com/agentvivekkumar/dontbemichael) — Run a small office of Claude Code agents from your desktop.
 - [Harness2](https://github.com/google-research/harness2) — Optimize AI agent harnesses through recursive self-improvement.
 - [Maestro](https://github.com/RunMaestro/Maestro) — Coordinate AI agents from one command center.
 - [Mission Control (Builderz)](https://github.com/builderz-labs/mission-control) — Assign agent tasks, review runs, and track spending.
