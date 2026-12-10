@@ -17,7 +17,7 @@ Tools and projects I use, organized by category.
 - [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) — Let AI run code on your computer to complete tasks.
 - [OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Chat with a team of AI agents, each with its own computer. · recommended ×2
 - [Orca](https://github.com/stablyai/orca) — Run multiple coding agents in one workspace. · recommended ×2
-- [T3 Code](https://github.com/pingdotgg/t3code) — Control Claude Code and other agents from your phone.
+- [T3 Code](https://github.com/pingdotgg/t3code) — Control Claude Code and other agents from your phone. · recommended ×2
 
 ### Agent Skills & Workflows
 
@@ -51,7 +51,7 @@ Tools and projects I use, organized by category.
 - [MotionClone](https://github.com/blixvip/MotionClone) — Rebuild reference videos as editable motion-graphics projects.
 - [OpenCodeReview](https://github.com/alibaba/open-code-review) — Review code diffs with an AI agent, line by line.
 - [Open Lovable](https://github.com/firecrawl/open-lovable) — Clone any website into a modern React app.
-- [OpenMotion](https://github.com/nexu-io/openmotion) — Reverse-engineer any video into editable motion graphics. · recommended ×2
+- [OpenMotion](https://github.com/nexu-io/openmotion) — Reverse-engineer any video into editable motion graphics. · recommended ×3
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) — Define what to build before asking AI to code.
 - [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) — Copy-ready prompts for Claude code-rendered videos.
 - [Ponytail](https://github.com/dietrichgebert/ponytail) — Guide AI agents to solve problems with less code.
@@ -71,6 +71,7 @@ Tools and projects I use, organized by category.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) — Enhance Claude Code with specialized commands and workflows.
 - [Superpowers](https://github.com/obra/superpowers) — Give your coding agent a senior engineer's workflow with subagents. · recommended ×2
 - [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) — Give Claude Code current, verified Three.js knowledge.
+- [Unslop](https://github.com/heydamir/unslop) — Turn AI-looking app UI into a designed interface.
 - [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) — Cinematic product promos with Remotion and shot recipes.
 
 ### Agent Memory & Context
@@ -124,7 +125,7 @@ Tools and projects I use, organized by category.
 - [Mission Control (Builderz)](https://github.com/builderz-labs/mission-control) — Assign agent tasks, review runs, and track spending.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Coordinate teams of agents in Claude Code.
 - [OpenClaw Mission Control](https://github.com/abhi1693/openclaw-mission-control) — Manage agent tasks and teamwork through OpenClaw Gateway.
-- [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×3
+- [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×4
 - [Rerun](https://github.com/rerun-build/rerun) — Hire AI coworkers that run your work for you.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Coordinate agent teams and automated workflows.
 
@@ -176,7 +177,7 @@ Tools and projects I use, organized by category.
 - [Humanizer](https://github.com/blader/humanizer) — Rewrite text to remove common signs of AI writing. · recommended ×2
 - [Impeccable](https://github.com/pbakaus/impeccable) — Guide coding agents to create better user interfaces.
 - [OpenDesign](https://github.com/nexu-io/open-design) — Create and refine prototypes with AI agents and your team.
-- [PPT Master](https://github.com/hugohe3/ppt-master) — Turn documents into native editable PowerPoint decks.
+- [PPT Master](https://github.com/hugohe3/ppt-master) — Turn documents into native editable PowerPoint decks. · recommended ×2
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) — Guide coding agents to design websites and app screens.
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — Give agents design rules for polished interfaces.
 - [unslop](https://github.com/heydamir/unslop) — Turn AI-generated-looking interfaces into designed ones.
@@ -185,7 +186,7 @@ Tools and projects I use, organized by category.
 ## Audio, Images & Video
 
 - [Anime.js](https://github.com/juliangarnier/anime) — Lightweight engine for CSS, SVG and DOM animation with staggering.
-- [AutoClip](https://github.com/zhouxiaoka/autoclip) — Cut long videos into captioned Shorts locally, no subscription.
+- [AutoClip](https://github.com/zhouxiaoka/autoclip) — Cut long videos into captioned Shorts locally, no subscription. · recommended ×2
 - [Babylon.js](https://github.com/BabylonJS/Babylon.js) — Build web games and 3D scenes with JavaScript. · recommended ×2
 - [Blender Skills](https://github.com/arjun988/blender-skills) — Teach coding agents to create 3D art in Blender. · recommended ×2
 - [Blender](https://github.com/blender/blender) — Free open-source 3D creation suite for animation. · recommended ×2
@@ -242,7 +243,7 @@ Tools and projects I use, organized by category.
 - [TweenJS](https://github.com/CreateJS/TweenJS) — Chainable tweens for any property, from the CreateJS suite.
 - [Two.js](https://github.com/jonobr1/two.js) — One 2D drawing API that renders to SVG, Canvas or WebGL.
 - [Voicebox](https://github.com/jamiepine/voicebox) — Clone voices, dictate text, and create AI speech.
-- [VoiceStudio](https://github.com/debpalash/VoiceStudio) — Clone voices and dub videos on your own computer.
+- [VoiceStudio](https://github.com/debpalash/VoiceStudio) — Clone voices and dub videos on your own computer. · recommended ×2
 - [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover) — Remove AI watermarks from content you own.
 - [Whisper](https://github.com/openai/whisper) — Transcribe speech into text with OpenAI's recognition model.
 - [YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill) — Plan YouTube videos, write scripts, and analyze audience retention.
@@ -295,6 +296,7 @@ Tools and projects I use, organized by category.
 - [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) — Find apps and services to host yourself.
 - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) — Recipes and examples for building with Claude.
 - [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts) — Starter projects for building with Claude Code.
+- [DeepTutor](https://github.com/HKUDS/DeepTutor) — Your own AI tutor for lifelong personalized learning.
 - [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) — Learn programming, math, and computer science for free.
 - [Public APIs](https://github.com/public-apis/public-apis) — Find free APIs for your projects.
 - [System Prompts Leaks](https://github.com/asgeirtj/system_prompts_leaks) — Browse collected system prompts from AI tools.
