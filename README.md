@@ -135,6 +135,7 @@ Tools and projects I use, organized by category.
 - [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×4
 - [Rerun](https://github.com/rerun-build/rerun) — Hire AI coworkers that run your work for you.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Coordinate agent teams and automated workflows.
+- [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) — Cut coding-agent token costs with experience-driven controls.
 
 ## AI Assistants
 
