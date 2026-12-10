@@ -37,6 +37,7 @@ Tools and projects I use, organized by category.
 - [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) — Break projects into tasks and run them with Claude Code.
 - [Claudeception](https://github.com/blader/Claudeception) — Turn lessons from coding sessions into reusable skills.
 - [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) — Let Claude and Codex review plans before building.
+- [Dify](https://github.com/langgenius/dify) — Build AI workflows and apps with low-code tools.
 - [ECC](https://github.com/affaan-m/ECC) — Improve coding agents with skills, memory, and development workflows.
 - [Elephant-Goldfish Model](https://github.com/google/elephant-goldfish-model) — Design and review software specs with AI agents.
 - [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) — Let coding agents cut, caption, and export video locally. · recommended ×2
@@ -45,6 +46,7 @@ Tools and projects I use, organized by category.
 - [gstack](https://github.com/garrytan/gstack) — Give Claude Code tools for planning, design, development, and review.
 - [Human Review](https://github.com/petergyang/human-review) — Edit HTML and Markdown visually and send feedback to AI agents.
 - [Hypit](https://github.com/hypit-ai/hypit) — Clone any viral video format with AI agents.
+- [LangChain](https://github.com/langchain-ai/langchain) — Build LLM-powered applications with composable chains.
 - [Line Art Animation](https://github.com/JDhruv14/line-art-animation) — Animate line-art SVG figures that walk and react.
 - [Matt Pocock's Skills](https://github.com/mattpocock/skills) — Ready-made instructions for coding agents.
 - [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src) — Browser-team guidance so AI agents stop writing outdated web code.
@@ -119,10 +121,14 @@ Tools and projects I use, organized by category.
 
 ## Agent Coordination
 
-- [CrewAI](https://github.com/crewAIInc/crewAI) — Build teams of AI agents that work together.
+- [AutoGen](https://github.com/microsoft/autogen) — Build multi-agent apps where agents collaborate on tasks.
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — Run autonomous AI agents that complete tasks alone.
+- [CrewAI](https://github.com/crewAIInc/crewAI) — Build teams of AI agents that work together. · recommended ×2
 - [Don't Be Michael](https://github.com/agentvivekkumar/dontbemichael) — Run a small office of Claude Code agents from your desktop.
 - [Harness2](https://github.com/google-research/harness2) — Optimize AI agent harnesses through recursive self-improvement.
+- [LangGraph](https://github.com/langchain-ai/langgraph) — Orchestrate advanced AI agents with stateful graphs.
 - [Maestro](https://github.com/RunMaestro/Maestro) — Coordinate AI agents from one command center.
+- [MetaGPT](https://github.com/geekan/MetaGPT) — Run an AI software team that builds products together.
 - [Mission Control (Builderz)](https://github.com/builderz-labs/mission-control) — Assign agent tasks, review runs, and track spending.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Coordinate teams of agents in Claude Code.
 - [OpenClaw Mission Control](https://github.com/abhi1693/openclaw-mission-control) — Manage agent tasks and teamwork through OpenClaw Gateway.
