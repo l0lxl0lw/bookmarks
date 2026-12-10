@@ -15,7 +15,7 @@ Tools and projects I use, organized by category.
 - [OpenCode](https://github.com/anomalyco/opencode) — Write code with an open-source AI agent.
 - [OpenDevin](https://github.com/OpenDevin/OpenDevin) — Run an open platform of AI software-engineer agents.
 - [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) — Let AI run code on your computer to complete tasks.
-- [OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Chat with a team of AI agents, each with its own computer.
+- [OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Chat with a team of AI agents, each with its own computer. · recommended ×2
 - [Orca](https://github.com/stablyai/orca) — Run multiple coding agents in one workspace. · recommended ×2
 - [T3 Code](https://github.com/pingdotgg/t3code) — Control Claude Code and other agents from your phone.
 
@@ -112,6 +112,7 @@ Tools and projects I use, organized by category.
 ### AI APIs
 
 - [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) — Use dozens of free AI models through one API endpoint.
+- [Magpie](https://github.com/yetone/magpie) — Pool paid AI plans so agents never hit limits.
 - [TypeSafe](https://docs.typesafe.ai/introduction) — Get AI decisions as structured answers your code can use.
 
 ## Agent Coordination
@@ -133,6 +134,7 @@ Tools and projects I use, organized by category.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) — Automate tasks with an agent that remembers past work.
 - [Hermes Claude Auth](https://github.com/kristianvast/hermes-claude-auth) — Patch Hermes to bypass Claude Code OAuth client restrictions.
 - [IronClaw](https://github.com/nearai/ironclaw) — Run an extensible AI assistant focused on privacy and security.
+- [Nod](https://github.com/n8n-io/nod) — Free AI assistant that handles inbox, calendar, and errands.
 
 ## AI Automation
 
@@ -146,7 +148,7 @@ Tools and projects I use, organized by category.
 - [Agent Browser](https://github.com/vercel-labs/agent-browser) — Let AI agents open pages and click elements from the shell. · recommended ×2
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) — Let AI agents search and read websites and social platforms.
 - [Camofox Browser](https://github.com/jo-inc/camofox-browser) — Give AI agents a browser built for web automation.
-- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Create command-line tools so agents can operate software. · recommended ×2
+- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Create command-line tools so agents can operate software. · recommended ×3
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) — Use Google Workspace apps from the command line.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) — Open-source headless browser for AI agents, built in Rust. · recommended ×2
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) — Extract website data using AI and Python.
@@ -271,15 +273,17 @@ Tools and projects I use, organized by category.
 ## Security & Testing
 
 - [BLA](https://github.com/qybaihe/bla) — Shield shipped software from AI reverse-engineering agents.
-- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — Hunt bugs with a Claude skill bundle for red-team work.
+- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — Hunt bugs with a Claude skill bundle for red-team work. · recommended ×2
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) — Analyze compiled code to find how programs work.
 - [PentAGI](https://github.com/vxcontrol/pentagi) — Automate penetration testing tasks with autonomous AI agents.
+- [Sherlock](https://github.com/sherlock-project/sherlock) — Search 400+ sites for a username in one scan.
 - [Strix](https://github.com/usestrix/strix) — Find and fix app vulnerabilities with AI pentesting.
 
 ## Local AI Models
 
 - [BitNet](https://github.com/microsoft/BitNet) — Run 1-bit language models with an optimized inference framework.
 - [DeepInfer](https://github.com/deepseek-ai/DeepInfer) — Run DeepSeek models fast at large scale.
+- [MiniMind](https://github.com/jingyaogong/minimind) — Train a tiny ChatGPT-style model from scratch in hours.
 - [Ollama](https://github.com/ollama/ollama) — Run AI models like DeepSeek and Qwen on your own laptop.
 
 ## Learning & Reference
