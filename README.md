@@ -47,6 +47,7 @@ Tools and projects I use, organized by category.
 - [Hypit](https://github.com/hypit-ai/hypit) — Clone any viral video format with AI agents.
 - [Line Art Animation](https://github.com/JDhruv14/line-art-animation) — Animate line-art SVG figures that walk and react.
 - [Matt Pocock's Skills](https://github.com/mattpocock/skills) — Ready-made instructions for coding agents.
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src) — Browser-team guidance so AI agents stop writing outdated web code.
 - [Motion Skills](https://github.com/iart-ai/motion-skills) — Teach coding agents to make motion graphics and animation.
 - [MotionClone](https://github.com/blixvip/MotionClone) — Rebuild reference videos as editable motion-graphics projects.
 - [OpenCodeReview](https://github.com/alibaba/open-code-review) — Review code diffs with an AI agent, line by line.
@@ -149,6 +150,7 @@ Tools and projects I use, organized by category.
 - [Agent Browser](https://github.com/vercel-labs/agent-browser) — Let AI agents open pages and click elements from the shell. · recommended ×2
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) — Let AI agents search and read websites and social platforms.
 - [Camofox Browser](https://github.com/jo-inc/camofox-browser) — Give AI agents a browser built for web automation.
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Let AI agents read console errors and network requests.
 - [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Create command-line tools so agents can operate software. · recommended ×3
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) — Use Google Workspace apps from the command line.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) — Open-source headless browser for AI agents, built in Rust. · recommended ×2
@@ -167,7 +169,7 @@ Tools and projects I use, organized by category.
 - [AFFiNE](https://github.com/toeverything/AFFiNE) — Open-source workspace combining docs, planning, and whiteboards.
 - [AI Design Skills](https://github.com/elayadesign/ai-design-skills) — Guide coding agents to build landing pages and Figma designs.
 - [Archify](https://github.com/tt-a1i/archify) — Turn ideas and code into interactive diagrams.
-- [Astryx](https://github.com/meta/astryx) — Build interfaces with Meta's customizable, agent-ready design system.
+- [Astryx](https://github.com/meta/astryx) — Build interfaces with Meta's customizable, agent-ready design system. · recommended ×2
 - [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — Give coding agents design guides inspired by popular brands. · recommended ×2
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) — Draw clean editorial diagrams as HTML and SVG. · recommended ×3 · used — really like it, use it
 - [draw.io](https://github.com/jgraph/drawio) — Create and edit diagrams in your browser.
@@ -270,6 +272,8 @@ Tools and projects I use, organized by category.
 - [REM](https://github.com/dansugc/reverse-engineer-marketing) — Reverse-engineer any company's marketing from one link. · recommended ×2
 - [Roast Room](https://github.com/nateherkai/roast-room) — Have AI advisors debate your business decisions in Claude Code.
 - [Social Media Skills](https://github.com/charlie947/social-media-skills) — Write LinkedIn posts and Reels scripts in your voice.
+- [Sure](https://github.com/we-promise/sure) — Free self-hosted personal finance app for net worth and spending.
+- [Uptime Kuma](https://github.com/louislam/uptime-kuma) — Monitor websites and apps, get alerts when they go down.
 
 ## Security & Testing
 
@@ -277,7 +281,7 @@ Tools and projects I use, organized by category.
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — Hunt bugs with a Claude skill bundle for red-team work. · recommended ×2
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) — Analyze compiled code to find how programs work.
 - [PentAGI](https://github.com/vxcontrol/pentagi) — Automate penetration testing tasks with autonomous AI agents.
-- [Sherlock](https://github.com/sherlock-project/sherlock) — Search 400+ sites for a username in one scan.
+- [Sherlock](https://github.com/sherlock-project/sherlock) — Search 400+ sites for a username in one scan. · recommended ×2
 - [Strix](https://github.com/usestrix/strix) — Find and fix app vulnerabilities with AI pentesting.
 
 ## Local AI Models
