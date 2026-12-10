@@ -168,7 +168,7 @@ Tools and projects I use, organized by category.
 - [Archify](https://github.com/tt-a1i/archify) — Turn ideas and code into interactive diagrams.
 - [Astryx](https://github.com/meta/astryx) — Build interfaces with Meta's customizable, agent-ready design system.
 - [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) — Give coding agents design guides inspired by popular brands. · recommended ×2
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — Draw clean editorial diagrams as HTML and SVG. · recommended ×3
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) — Draw clean editorial diagrams as HTML and SVG. · recommended ×3 · used — really like it, use it
 - [draw.io](https://github.com/jgraph/drawio) — Create and edit diagrams in your browser.
 - [Emil Kowalski Skills](https://github.com/emilkowalski/skills) — Teach coding agents animation and design judgment.
 - [Hairline](https://github.com/lucasmarkes/hairline) — Add interactive isometric line animations to websites.
@@ -199,7 +199,7 @@ Tools and projects I use, organized by category.
 - [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) — Replace video subjects with AI while preserving original audio.
 - [gifenc](https://github.com/mattdesl/gifenc) — Fast GIF encoder in JavaScript for exporting your animations.
 - [Godot](https://github.com/godotengine/godot) — Open-source 2D and 3D game engine with a built-in animation player.
-- [Handy](https://github.com/cjpais/Handy) — Free open-source dictation app that runs speech-to-text locally.
+- [Handy](https://github.com/cjpais/Handy) — Free open-source dictation app that runs speech-to-text locally. · used — really like it, using it
 - [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×5
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) — Run an Instagram account with thirteen Claude skills. · recommended ×2
 - [Instant Meshes](https://github.com/wjakob/instant-meshes) — Turn dense triangle meshes into clean quad meshes automatically.
