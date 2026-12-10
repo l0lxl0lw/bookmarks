@@ -132,6 +132,7 @@ Tools and projects I use, organized by category.
 - [Mission Control (Builderz)](https://github.com/builderz-labs/mission-control) — Assign agent tasks, review runs, and track spending.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) — Coordinate teams of agents in Claude Code.
 - [OpenClaw Mission Control](https://github.com/abhi1693/openclaw-mission-control) — Manage agent tasks and teamwork through OpenClaw Gateway.
+- [Phone Harness](https://github.com/phone-harness/phone-harness) — Let Claude Code control your iPhone or Android phone.
 - [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×4
 - [Rerun](https://github.com/rerun-build/rerun) — Hire AI coworkers that run your work for you.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Coordinate agent teams and automated workflows.
