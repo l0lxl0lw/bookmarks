@@ -69,7 +69,9 @@ Tools and projects I use, organized by category.
 - [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) — Guide coding agents to find and verify security vulnerabilities. · recommended ×2
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Score agent skills out of 100 and test their real impact.
 - [Skills CLI](https://github.com/vercel-labs/skills) — Install and manage agent skills across coding agents.
-- [SkillSpector](https://github.com/nvidia/skillspector) — Scan agent skills for security risks before installing them.
+- [Skills Janitor](https://github.com/khendzel/skills-janitor) — Swipe through Claude Code skills, delete unused ones fast.
+- [SkillSpector](https://github.com/nvidia/skillspector) — Scan agent skills for security risks before installing them. · recommended ×2
+- [Snyk Agent Scan](https://github.com/snyk/agent-scan) — Scan MCP servers and skills for prompt injection risks.
 - [Stitch Skills](https://github.com/google-labs-code/stitch-skills) — Use Google Stitch designs in coding agents via official skills.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) — Enhance Claude Code with specialized commands and workflows.
 - [Superpowers](https://github.com/obra/superpowers) — Give your coding agent a senior engineer's workflow with subagents. · recommended ×2
@@ -93,7 +95,7 @@ Tools and projects I use, organized by category.
 - [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills) — Browse categorized skills for OpenClaw agents.
 - [Awesome Paperclip](https://github.com/gsxdsm/awesome-paperclip) — Find plugins to extend Paperclip.
 - [Claude Code Mods](https://github.com/nateherkai/claude-code-mods) — Add cache, recording, goal, and collision mods to Claude Code.
-- [Claude Code Router](https://github.com/musistudio/claude-code-router) — Route Claude Code requests across models and providers.
+- [Claude Code Router](https://github.com/musistudio/claude-code-router) — Route Claude Code requests across models and providers. · recommended ×2
 - [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) — Browse Anthropic's official directory of Claude Code plugins.
 - [Cursor Plugins](https://github.com/cursor/plugins) — Official Cursor plugins for popular developer tools and frameworks.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) — Add workplace tools and workflows to Claude Cowork.
@@ -136,6 +138,8 @@ Tools and projects I use, organized by category.
 - [Paperclip](https://github.com/paperclipai/paperclip) — Manage AI agents and their work in one app. · recommended ×4
 - [Rerun](https://github.com/rerun-build/rerun) — Hire AI coworkers that run your work for you.
 - [Ruflo](https://github.com/ruvnet/ruflo) — Coordinate agent teams and automated workflows.
+- [Squeez](https://github.com/claudioemmanuel/squeez) — Compress terminal output up to 95% before agents read it.
+- [Token Optimizer](https://github.com/alexgreensh/token-optimizer) — Track context usage and save decisions before auto-compaction.
 - [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) — Cut coding-agent token costs with experience-driven controls.
 
 ## AI Assistants
@@ -288,7 +292,9 @@ Tools and projects I use, organized by category.
 - [BLA](https://github.com/qybaihe/bla) — Shield shipped software from AI reverse-engineering agents.
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — Hunt bugs with a Claude skill bundle for red-team work. · recommended ×2
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) — Analyze compiled code to find how programs work.
+- [Keploy](https://github.com/keploy/keploy) — Turn real API traffic into replayable tests automatically.
 - [PentAGI](https://github.com/vxcontrol/pentagi) — Automate penetration testing tasks with autonomous AI agents.
+- [Promptfoo](https://github.com/promptfoo/promptfoo) — Red-team and evaluate LLM apps before users do.
 - [Sherlock](https://github.com/sherlock-project/sherlock) — Search 400+ sites for a username in one scan. · recommended ×2
 - [Strix](https://github.com/usestrix/strix) — Find and fix app vulnerabilities with AI pentesting.
 
