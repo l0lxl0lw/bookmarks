@@ -10,6 +10,7 @@ Tools and projects I use, organized by category.
 - [Claude Engineer](https://github.com/Doriandarko/claude-engineer) — Build software through an interactive Claude-powered command line.
 - [Cline](https://github.com/cline/cline) — Code with an AI agent inside VS Code.
 - [Continue](https://github.com/continuedev/continue) — Add AI code assistance to VS Code and JetBrains.
+- [FreeHand](https://github.com/microsoft/FreeHand) — Microsoft Research coding agent using only a shell and short prompt.
 - [Goose](https://github.com/aaif-goose/goose) — Use AI to install, edit, run, and test code.
 - [Herdr](https://herdr.dev/) — Run coding agents that keep working after closing the app.
 - [OpenCode](https://github.com/anomalyco/opencode) — Write code with an open-source AI agent.
@@ -85,6 +86,7 @@ Tools and projects I use, organized by category.
 - [billion-context](https://github.com/ranxianglei/billion-context) — Compress conversation history to keep coding agents running longer.
 - [Claude Mem](https://github.com/thedotmack/claude-mem) — Carry useful context from past sessions into future ones.
 - [Context7](https://github.com/upstash/context7) — Give coding agents up-to-date library documentation.
+- [Hindsight](https://github.com/hindsightai/hindsight) — Searchable long-term memory for AI agents across sessions.
 - [QMD Skill](https://github.com/levineam/qmd-skill) — Teach agents to search Markdown files with QMD.
 - [SAG-Wiki](https://github.com/Zleap-AI/SAG-Wiki) — Search your local files without LLM calls or embeddings.
 
@@ -210,7 +212,6 @@ Tools and projects I use, organized by category.
 - [earshot](https://github.com/Leonxlnx/earshot) — Let coding agents analyze, review, and create sound locally.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Transcribe speech into captions four times faster than Whisper.
 - [Filament](https://github.com/google/filament) — Render realistic 3D graphics on phones, desktops, and the web.
-- [Forma](https://github.com/wrong-nebula/forma) — 1.7MB headless 3D modeling engine built for AI agents.
 - [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) — Replace video subjects with AI while preserving original audio.
 - [gifenc](https://github.com/mattdesl/gifenc) — Fast GIF encoder in JavaScript for exporting your animations.
 - [Godot](https://github.com/godotengine/godot) — Open-source 2D and 3D game engine with a built-in animation player.
@@ -252,6 +253,7 @@ Tools and projects I use, organized by category.
 - [Remotion Skills](https://github.com/remotion-dev/skills) — Teach coding agents how to build Remotion videos. · recommended ×2
 - [Replicad](https://github.com/sgenoud/replicad) — Build 3D CAD models with code in the browser.
 - [Rescript](https://github.com/wassgha/rescript) — Cut video and audio offline by editing the transcript.
+- [Sculta](https://github.com/wrong-nebula/sculta) — 1.7MB headless 3D modeling engine built for AI agents. · recommended ×2
 - [Shifty](https://github.com/jeremyckahn/shifty) — Fast, tiny tweening engine with custom easing curves.
 - [Three.js](https://github.com/mrdoob/three.js) — Build real-time 3D graphics for the web. · recommended ×3
 - [TweenJS](https://github.com/CreateJS/TweenJS) — Chainable tweens for any property, from the CreateJS suite.
@@ -271,7 +273,6 @@ Tools and projects I use, organized by category.
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) — Run full SEO audits inside Claude Code. · recommended ×3
 - [Founder Skill](https://github.com/Jakeschincariol/founder-skill) — Test a business idea before launch with AI advisors.
 - [Google Maps Scraper Kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Export Google Maps business leads and contact details to CSV.
-- [Harvey](https://github.com/ethanplusai/harvey) — Find sales prospects, draft outreach emails, and handle replies.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — Send invoices, quotes, and track payments automatically.
 - [jev-seo](https://github.com/AgriciDaniel/jev-seo) — Audit any website's SEO from one URL.
 - [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) — Draft LinkedIn posts, comments, and content plans with AI agents.
@@ -283,6 +284,7 @@ Tools and projects I use, organized by category.
 - [Postiz](https://github.com/gitroomhq/postiz-app) — Schedule and publish social media posts.
 - [REM](https://github.com/dansugc/reverse-engineer-marketing) — Reverse-engineer any company's marketing from one link. · recommended ×2
 - [Roast Room](https://github.com/nateherkai/roast-room) — Have AI advisors debate your business decisions in Claude Code.
+- [Sellbird](https://github.com/ethanplusai/sellbird) — Find sales prospects, draft outreach emails, and handle replies. · recommended ×2
 - [Social Media Skills](https://github.com/charlie947/social-media-skills) — Write LinkedIn posts and Reels scripts in your voice.
 - [Sure](https://github.com/we-promise/sure) — Free self-hosted personal finance app for net worth and spending.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) — Monitor websites and apps, get alerts when they go down.
@@ -302,6 +304,7 @@ Tools and projects I use, organized by category.
 
 - [BitNet](https://github.com/microsoft/BitNet) — Run 1-bit language models with an optimized inference framework.
 - [DeepInfer](https://github.com/deepseek-ai/DeepInfer) — Run DeepSeek models fast at large scale.
+- [Magnitude](https://github.com/magnitudedev/magnitude) — Run large open AI models locally on your own hardware.
 - [MiniMind](https://github.com/jingyaogong/minimind) — Train a tiny ChatGPT-style model from scratch in hours.
 - [Ollama](https://github.com/ollama/ollama) — Run AI models like DeepSeek and Qwen on your own laptop.
 
