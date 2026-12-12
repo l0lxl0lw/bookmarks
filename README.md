@@ -152,6 +152,7 @@ Tools and projects I use, organized by category.
 - [Hermes Claude Auth](https://github.com/kristianvast/hermes-claude-auth) — Patch Hermes to bypass Claude Code OAuth client restrictions.
 - [IronClaw](https://github.com/nearai/ironclaw) — Run an extensible AI assistant focused on privacy and security.
 - [Nod](https://github.com/n8n-io/nod) — Free AI assistant that handles inbox, calendar, and errands.
+- [ULTRON](https://github.com/FatihMakes/Mark-LVIII) — FatihMakes Mark LVIII local voice assistant controlling your computer.
 
 ## AI Automation
 
