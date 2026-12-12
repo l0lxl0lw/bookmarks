@@ -203,12 +203,16 @@ Tools and projects I use, organized by category.
 ## Audio, Images & Video
 
 - [Anime.js](https://github.com/juliangarnier/anime) — Lightweight engine for CSS, SVG and DOM animation with staggering.
+- [Auto-Editor](https://github.com/WyattBlue/auto-editor) — Strip silence and pauses from talking-head footage automatically.
 - [AutoClip](https://github.com/zhouxiaoka/autoclip) — Cut long videos into captioned Shorts locally, no subscription. · recommended ×2
 - [Babylon.js](https://github.com/BabylonJS/Babylon.js) — Build web games and 3D scenes with JavaScript. · recommended ×2
 - [Blender Skills](https://github.com/arjun988/blender-skills) — Teach coding agents to create 3D art in Blender. · recommended ×2
 - [Blender](https://github.com/blender/blender) — Free open-source 3D creation suite for animation. · recommended ×2
 - [CadQuery](https://github.com/CadQuery/cadquery) — Build parametric 3D CAD models with Python scripts.
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) — Turn text into voiceovers with open-source speech models. · recommended ×2
+- [ComfyUI MCP](https://github.com/Comfy-Org/comfy-mcp) — Run local ComfyUI image and video workflows from agents.
+- [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) — Automate DaVinci Resolve timelines and renders over MCP.
+- [Diffusion Studio](https://github.com/diffusionstudio/core) — Developer-first video engine with an MCP server.
 - [Drei](https://github.com/pmndrs/drei) — Add ready-made helpers for React Three Fiber scenes.
 - [earshot](https://github.com/Leonxlnx/earshot) — Let coding agents analyze, review, and create sound locally.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Transcribe speech into captions four times faster than Whisper.
@@ -221,10 +225,12 @@ Tools and projects I use, organized by category.
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) — Run an Instagram account with thirteen Claude skills. · recommended ×2
 - [Instant Meshes](https://github.com/wjakob/instant-meshes) — Turn dense triangle meshes into clean quad meshes automatically.
 - [Jolt Physics](https://github.com/jrouwe/JoltPhysics) — Simulate rigid-body physics and collisions in games and VR.
+- [Kokoro TTS MCP](https://github.com/mberg/kokoro-tts-mcp) — Local text-to-speech for agents via the Kokoro model.
 - [Konva](https://github.com/konvajs/konva) — Canvas framework for draggable, layered, interactive shapes.
 - [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) — Create animated films in reusable visual styles with coding agents.
 - [librosa](https://github.com/librosa/librosa) — Python library for audio and music analysis.
 - [Lottie](https://github.com/airbnb/lottie-web) — Plays After Effects animations on the web from exported JSON.
+- [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) — Generate AI video locally with Lightricks LTX models.
 - [Lume](https://github.com/lume/lume) — Build 2D and 3D graphics as HTML elements, via CSS3D or WebGL.
 - [Manifold](https://github.com/elalish/manifold) — Build solid 3D meshes with reliable Boolean operations.
 - [Manim](https://github.com/ManimCommunity/manim) — The Python engine behind 3Blue1Brown-style math animations.
@@ -239,23 +245,26 @@ Tools and projects I use, organized by category.
 - [Ola](https://github.com/franciscop/ola) — Transitions numbers smoothly over time instead of jumping.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Generate images and videos in a self-hosted studio. · recommended ×2
 - [Open3D](https://github.com/isl-org/Open3D) — Process and visualize 3D data in C++ and Python.
+- [OpenCut](https://github.com/OpenCut-app/OpenCut) — Open-source video editor for web and desktop, CapCut alternative.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — Turn your coding agent into a video studio. · recommended ×2
 - [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) — Exchange 3D scene descriptions between graphics applications.
 - [Openverse](https://github.com/wordpress/openverse) — Search openly licensed images and audio for projects.
 - [Photoshoot](https://github.com/ralksta/ComfyUI-Photoshoot) — Shoot a whole photo series of one consistent person.
 - [Pixelfx](https://github.com/patch-gg/pixelfx) — 244 pixel-art effects plus a Claude Code skill.
 - [PlayCanvas](https://github.com/playcanvas/engine) — Build interactive 2D and 3D apps for any browser.
+- [Premiere Pro MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) — Automate Adobe Premiere Pro editing through MCP tools.
 - [Proton](https://github.com/drawcall/Proton) — Lightweight particle engine for fire, sparks and snow.
 - [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) — Generate speech, design voices, and clone voices.
 - [React Postprocessing](https://github.com/pmndrs/react-postprocessing) — Cinematic post-processing effects for React Three Fiber.
 - [React Three Fiber](https://github.com/pmndrs/react-three-fiber) — Render Three.js scenes with React components.
 - [React Three Rapier](https://github.com/pmndrs/react-three-rapier) — Add real physics to React Three Fiber scenes.
 - [Remotion](https://github.com/remotion-dev/remotion) — Create videos programmatically with React.
-- [Remotion Skills](https://github.com/remotion-dev/skills) — Teach coding agents how to build Remotion videos. · recommended ×2
+- [Remotion Skills](https://github.com/remotion-dev/skills) — Teach coding agents how to build Remotion videos. · recommended ×3
 - [Replicad](https://github.com/sgenoud/replicad) — Build 3D CAD models with code in the browser.
 - [Rescript](https://github.com/wassgha/rescript) — Cut video and audio offline by editing the transcript.
 - [Sculta](https://github.com/wrong-nebula/sculta) — 1.7MB headless 3D modeling engine built for AI agents. · recommended ×2
 - [Shifty](https://github.com/jeremyckahn/shifty) — Fast, tiny tweening engine with custom easing curves.
+- [Theatre.js](https://github.com/theatre-js/theatre) — Keyframe animation studio for Three.js, React, and SVG.
 - [Three.js](https://github.com/mrdoob/three.js) — Build real-time 3D graphics for the web. · recommended ×3
 - [TweenJS](https://github.com/CreateJS/TweenJS) — Chainable tweens for any property, from the CreateJS suite.
 - [Two.js](https://github.com/jonobr1/two.js) — One 2D drawing API that renders to SVG, Canvas or WebGL.
