@@ -13,6 +13,7 @@ Tools and projects I use, organized by category.
 - [FreeHand](https://github.com/microsoft/FreeHand) — Microsoft Research coding agent using only a shell and short prompt. · recommended ×2
 - [Goose](https://github.com/aaif-goose/goose) — Use AI to install, edit, run, and test code.
 - [Herdr](https://herdr.dev/) — Run coding agents that keep working after closing the app.
+- [jcode](https://github.com/1jehuang/jcode) — Fast Rust coding agent harness for parallel multi-agent workflows.
 - [OpenCode](https://github.com/anomalyco/opencode) — Write code with an open-source AI agent.
 - [OpenDevin](https://github.com/OpenDevin/OpenDevin) — Run an open platform of AI software-engineer agents.
 - [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) — Let AI run code on your computer to complete tasks.
