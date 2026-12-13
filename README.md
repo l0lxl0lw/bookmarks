@@ -30,6 +30,7 @@ Tools and projects I use, organized by category.
 - [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Find 180 security-graded video skills for coding agents.
 - [Awesome Opus 5-5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) — Viral Claude Opus videos with prompts behind them.
 - [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — Plan and build software with structured AI workflows.
+- [book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn any book into a structured agent skill with chapters.
 - [Caveman](https://github.com/JuliusBrussee/caveman) — Reduce agent response length with stripped-down language.
 - [Claude Ads](https://github.com/AgriciDaniel/claude-ads) — Manage and audit ad campaigns across 12 platforms.
 - [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) — Make viral animated story shorts with Claude Code.
