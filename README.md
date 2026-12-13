@@ -239,6 +239,7 @@ Tools and projects I use, organized by category.
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Let Claude build and control 3D scenes in Blender.
 - [MeshLab](https://github.com/cnr-isti-vclab/meshlab) — Edit, clean, and repair large 3D triangle meshes.
 - [Meshroom](https://github.com/alicevision/Meshroom) — Turn photos into detailed 3D models with photogrammetry.
+- [Mimvox](https://github.com/tarpetos/mimvox) — Clone your voice locally and speak text in sixty languages.
 - [Motion](https://github.com/motiondivision/motion) — Animate React, JavaScript, and Vue with springs and gestures. · recommended ×2
 - [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — Code explainer animations in TypeScript with a live preview editor.
 - [motiscope](https://github.com/KumarSashank/motiscope) — Recreate web animations from a screen recording.
