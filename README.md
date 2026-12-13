@@ -218,8 +218,11 @@ Tools and projects I use, organized by category.
 - [Diffusion Studio](https://github.com/diffusionstudio/core) — Developer-first video engine with an MCP server.
 - [Drei](https://github.com/pmndrs/drei) — Add ready-made helpers for React Three Fiber scenes.
 - [earshot](https://github.com/Leonxlnx/earshot) — Let coding agents analyze, review, and create sound locally.
+- [Effekseer](https://github.com/effekseer/Effekseer) — Design particle effects like explosions and fire for games.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Transcribe speech into captions four times faster than Whisper.
 - [Filament](https://github.com/google/filament) — Render realistic 3D graphics on phones, desktops, and the web.
+- [FreeMoCap](https://github.com/freemocap/freemocap) — Capture human motion from ordinary cameras without markers or suits.
+- [Friction](https://github.com/friction2d/friction) — Create vector and raster motion graphics for web and video.
 - [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) — Replace video subjects with AI while preserving original audio.
 - [gifenc](https://github.com/mattdesl/gifenc) — Fast GIF encoder in JavaScript for exporting your animations.
 - [Godot](https://github.com/godotengine/godot) — Open-source 2D and 3D game engine with a built-in animation player.
@@ -245,14 +248,18 @@ Tools and projects I use, organized by category.
 - [Motion](https://github.com/motiondivision/motion) — Animate React, JavaScript, and Vue with springs and gestures. · recommended ×2
 - [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — Code explainer animations in TypeScript with a live preview editor.
 - [motiscope](https://github.com/KumarSashank/motiscope) — Recreate web animations from a screen recording.
+- [Natron](https://github.com/NatronGitHub/Natron) — Composite visual effects with a node-based open-source workflow.
 - [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio) — Create 3D scenes from photos with neural radiance fields.
 - [Ola](https://github.com/franciscop/ola) — Transitions numbers smoothly over time instead of jumping.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — Generate images and videos in a self-hosted studio. · recommended ×2
 - [Open3D](https://github.com/isl-org/Open3D) — Process and visualize 3D data in C++ and Python.
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) — Open-source video editor for web and desktop, CapCut alternative.
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — Turn your coding agent into a video studio. · recommended ×2
+- [OpenToonz](https://github.com/opentoonz/opentoonz) — Produce professional 2D animation with this open-source studio software.
 - [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) — Exchange 3D scene descriptions between graphics applications.
+- [OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb) — Store and process cinematic 3D volumetric data like smoke.
 - [Openverse](https://github.com/wordpress/openverse) — Search openly licensed images and audio for projects.
+- [Pencil2D](https://github.com/pencil2d/pencil) — Draw hand-drawn 2D animation frame by frame, simply.
 - [Photoshoot](https://github.com/ralksta/ComfyUI-Photoshoot) — Shoot a whole photo series of one consistent person.
 - [Pixelfx](https://github.com/patch-gg/pixelfx) — 244 pixel-art effects plus a Claude Code skill.
 - [PlayCanvas](https://github.com/playcanvas/engine) — Build interactive 2D and 3D apps for any browser.
@@ -268,7 +275,9 @@ Tools and projects I use, organized by category.
 - [Rescript](https://github.com/wassgha/rescript) — Cut video and audio offline by editing the transcript.
 - [Sculta](https://github.com/wrong-nebula/sculta) — 1.7MB headless 3D modeling engine built for AI agents. · recommended ×2
 - [Shifty](https://github.com/jeremyckahn/shifty) — Fast, tiny tweening engine with custom easing curves.
-- [Theatre.js](https://github.com/theatre-js/theatre) — Keyframe animation studio for Three.js, React, and SVG.
+- [SVG.js](https://github.com/svgdotjs/svg.js) — Manipulate and animate SVG graphics directly in the browser.
+- [Synfig Studio](https://github.com/synfig/synfig) — Animate 2D films without drawing every frame by hand.
+- [Theatre.js](https://github.com/theatre-js/theatre) — Keyframe animation studio for Three.js, React, and SVG. · recommended ×2
 - [Three.js](https://github.com/mrdoob/three.js) — Build real-time 3D graphics for the web. · recommended ×3
 - [TweenJS](https://github.com/CreateJS/TweenJS) — Chainable tweens for any property, from the CreateJS suite.
 - [Two.js](https://github.com/jonobr1/two.js) — One 2D drawing API that renders to SVG, Canvas or WebGL.
