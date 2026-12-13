@@ -10,7 +10,7 @@ Tools and projects I use, organized by category.
 - [Claude Engineer](https://github.com/Doriandarko/claude-engineer) — Build software through an interactive Claude-powered command line.
 - [Cline](https://github.com/cline/cline) — Code with an AI agent inside VS Code.
 - [Continue](https://github.com/continuedev/continue) — Add AI code assistance to VS Code and JetBrains.
-- [FreeHand](https://github.com/microsoft/FreeHand) — Microsoft Research coding agent using only a shell and short prompt.
+- [FreeHand](https://github.com/microsoft/FreeHand) — Microsoft Research coding agent using only a shell and short prompt. · recommended ×2
 - [Goose](https://github.com/aaif-goose/goose) — Use AI to install, edit, run, and test code.
 - [Herdr](https://herdr.dev/) — Run coding agents that keep working after closing the app.
 - [OpenCode](https://github.com/anomalyco/opencode) — Write code with an open-source AI agent.
