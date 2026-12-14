@@ -12,6 +12,7 @@ Tools and projects I use, organized by category.
 - [Continue](https://github.com/continuedev/continue) — Add AI code assistance to VS Code and JetBrains.
 - [FreeHand](https://github.com/microsoft/FreeHand) — Microsoft Research coding agent using only a shell and short prompt. · recommended ×2
 - [Goose](https://github.com/aaif-goose/goose) — Use AI to install, edit, run, and test code.
+- [Heard](https://github.com/heardlabs/heard) — Hear spoken summaries when coding agents finish, fail, or need approval.
 - [Herdr](https://herdr.dev/) — Run coding agents that keep working after closing the app.
 - [jcode](https://github.com/1jehuang/jcode) — Fast Rust coding agent harness for parallel multi-agent workflows.
 - [OpenCode](https://github.com/anomalyco/opencode) — Write code with an open-source AI agent.
