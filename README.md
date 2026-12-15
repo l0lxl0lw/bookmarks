@@ -228,6 +228,7 @@ Tools and projects I use, organized by category.
 - [gifenc](https://github.com/mattdesl/gifenc) — Fast GIF encoder in JavaScript for exporting your animations.
 - [Godot](https://github.com/godotengine/godot) — Open-source 2D and 3D game engine with a built-in animation player.
 - [Handy](https://github.com/cjpais/Handy) — Free open-source dictation app that runs speech-to-text locally. · used — really like it, using it
+- [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) — Turn a single photo into a detailed 3D model.
 - [Hyperframes](https://github.com/heygen-com/hyperframes) — Turn HTML into videos with tools built for agents. · recommended ×5
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) — Run an Instagram account with thirteen Claude skills. · recommended ×2
 - [Instant Meshes](https://github.com/wjakob/instant-meshes) — Turn dense triangle meshes into clean quad meshes automatically.
@@ -241,8 +242,9 @@ Tools and projects I use, organized by category.
 - [Lume](https://github.com/lume/lume) — Build 2D and 3D graphics as HTML elements, via CSS3D or WebGL.
 - [Manifold](https://github.com/elalish/manifold) — Build solid 3D meshes with reliable Boolean operations.
 - [Manim](https://github.com/ManimCommunity/manim) — The Python engine behind 3Blue1Brown-style math animations.
+- [MapAnything](https://github.com/facebookresearch/map-anything) — Turn photos or video into a full 3D scene.
 - [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) — Share rich material and look-development data between 3D apps.
-- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Let Claude build and control 3D scenes in Blender.
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — Let Claude build and control 3D scenes in Blender. · recommended ×2
 - [MeshLab](https://github.com/cnr-isti-vclab/meshlab) — Edit, clean, and repair large 3D triangle meshes.
 - [Meshroom](https://github.com/alicevision/Meshroom) — Turn photos into detailed 3D models with photogrammetry.
 - [Mimvox](https://github.com/tarpetos/mimvox) — Clone your voice locally and speak text in sixty languages.
@@ -264,6 +266,7 @@ Tools and projects I use, organized by category.
 - [Photoshoot](https://github.com/ralksta/ComfyUI-Photoshoot) — Shoot a whole photo series of one consistent person.
 - [Pixelfx](https://github.com/patch-gg/pixelfx) — 244 pixel-art effects plus a Claude Code skill.
 - [PlayCanvas](https://github.com/playcanvas/engine) — Build interactive 2D and 3D apps for any browser.
+- [Poly Haven](https://github.com/Poly-Haven/polyhavenassets) — Free textures, materials, models, and HDRIs for 3D scenes.
 - [Premiere Pro MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) — Automate Adobe Premiere Pro editing through MCP tools.
 - [Proton](https://github.com/drawcall/Proton) — Lightweight particle engine for fire, sparks and snow.
 - [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) — Generate speech, design voices, and clone voices.
@@ -282,6 +285,7 @@ Tools and projects I use, organized by category.
 - [Three.js](https://github.com/mrdoob/three.js) — Build real-time 3D graphics for the web. · recommended ×3
 - [TweenJS](https://github.com/CreateJS/TweenJS) — Chainable tweens for any property, from the CreateJS suite.
 - [Two.js](https://github.com/jonobr1/two.js) — One 2D drawing API that renders to SVG, Canvas or WebGL.
+- [UniRig](https://github.com/VAST-AI-Research/UniRig) — Add a skeleton to 3D models for posing and animation.
 - [Voicebox](https://github.com/jamiepine/voicebox) — Clone voices, dictate text, and create AI speech.
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) — Clone voices and dub videos on your own computer. · recommended ×2
 - [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover) — Remove AI watermarks from content you own.
