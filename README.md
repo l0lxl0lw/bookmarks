@@ -331,6 +331,7 @@ Tools and projects I use, organized by category.
 - [Magnitude](https://github.com/magnitudedev/magnitude) — Run large open AI models locally on your own hardware.
 - [MiniMind](https://github.com/jingyaogong/minimind) — Train a tiny ChatGPT-style model from scratch in hours.
 - [Ollama](https://github.com/ollama/ollama) — Run AI models like DeepSeek and Qwen on your own laptop.
+- [Strata](https://github.com/Niko1221/Strata) — Run large AI models on small GPUs and 16GB Macs.
 
 ## Learning & Reference
 
