@@ -31,11 +31,13 @@ Tools and projects I use, organized by category.
 - [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) — Guide Claude Code to avoid common coding mistakes.
 - [Anthropic Skills](https://github.com/anthropics/skills) — Browse Anthropic's reusable instructions for AI agents.
 - [Antialgorithm](https://github.com/mankidev/antialgorithm) — Skip Claude's average first idea for standout designs.
+- [Antislop Docs](https://github.com/jhuse25/anti-slop-design-skills) — Structure documents so they never read AI-generated.
 - [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Find 180 security-graded video skills for coding agents.
 - [Awesome Opus 5-5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) — Viral Claude Opus videos with prompts behind them.
 - [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — Plan and build software with structured AI workflows.
 - [book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn any book into a structured agent skill with chapters.
 - [Caveman](https://github.com/JuliusBrussee/caveman) — Reduce agent response length with stripped-down language.
+- [Check Citations](https://github.com/PHY041/claude-skill-citation-checker) — Verify citations exist and actually support your claims.
 - [Claude Ads](https://github.com/AgriciDaniel/claude-ads) — Manage and audit ad campaigns across 12 platforms.
 - [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) — Make viral animated story shorts with Claude Code.
 - [Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase) — Hand-painted cartoon animation starter kit for Claude.
@@ -43,6 +45,7 @@ Tools and projects I use, organized by category.
 - [Claude Shorts Skills](https://github.com/fahnjazz/claude-shorts-skills) — Animate a full 3D cartoon from a story idea.
 - [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) — Break projects into tasks and run them with Claude Code.
 - [Claudeception](https://github.com/blader/Claudeception) — Turn lessons from coding sessions into reusable skills.
+- [De-Slop](https://github.com/ashleahwilson/ai-marketing-bench) — Remove empty claims and AI tells from writing.
 - [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) — Let Claude and Codex review plans before building.
 - [Dify](https://github.com/langgenius/dify) — Build AI workflows and apps with low-code tools.
 - [ECC](https://github.com/affaan-m/ECC) — Improve coding agents with skills, memory, and development workflows.
@@ -53,6 +56,7 @@ Tools and projects I use, organized by category.
 - [gstack](https://github.com/garrytan/gstack) — Give Claude Code tools for planning, design, development, and review.
 - [Human Review](https://github.com/petergyang/human-review) — Edit HTML and Markdown visually and send feedback to AI agents.
 - [Hypit](https://github.com/hypit-ai/hypit) — Clone any viral video format with AI agents.
+- [Kill AI Slop](https://github.com/yetone/kill-ai-slop) — Scan projects for common AI design and copy patterns.
 - [LangChain](https://github.com/langchain-ai/langchain) — Build LLM-powered applications with composable chains.
 - [Line Art Animation](https://github.com/JDhruv14/line-art-animation) — Animate line-art SVG figures that walk and react.
 - [Matt Pocock's Skills](https://github.com/mattpocock/skills) — Ready-made instructions for coding agents.
@@ -65,6 +69,8 @@ Tools and projects I use, organized by category.
 - [OpenSpec](https://github.com/Fission-AI/OpenSpec) — Define what to build before asking AI to code.
 - [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) — Copy-ready prompts for Claude code-rendered videos.
 - [Ponytail](https://github.com/dietrichgebert/ponytail) — Guide AI agents to solve problems with less code.
+- [Presentation Design Skill](https://github.com/blisse-code/presentation-design-skill) — Design slides like an editorial designer, not a template.
+- [Quirón](https://github.com/illien-dev/quiron) — Measure writing against pre-ChatGPT human text traits.
 - [Plannotator](https://github.com/backnotprop/plannotator) — Annotate your agent's plans and send feedback back.
 - [raea](https://github.com/shinyobjectz/raea) — Tell your AI what to make — videos, 3D, and games.
 - [Ralph Claude Code](https://github.com/frankbria/ralph-claude-code) — Run Claude Code in a loop until tasks finish.
@@ -256,6 +262,7 @@ Tools and projects I use, organized by category.
 - [Motion](https://github.com/motiondivision/motion) — Animate React, JavaScript, and Vue with springs and gestures. · recommended ×2
 - [Motion Canvas](https://github.com/motion-canvas/motion-canvas) — Code explainer animations in TypeScript with a live preview editor.
 - [motiscope](https://github.com/KumarSashank/motiscope) — Recreate web animations from a screen recording.
+- [My Voice](https://github.com/elwaleedg/my-voice) — Learn your personal writing style from your edits.
 - [Natron](https://github.com/NatronGitHub/Natron) — Composite visual effects with a node-based open-source workflow.
 - [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio) — Create 3D scenes from photos with neural radiance fields.
 - [Ola](https://github.com/franciscop/ola) — Transitions numbers smoothly over time instead of jumping.
