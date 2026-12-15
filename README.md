@@ -27,8 +27,10 @@ Tools and projects I use, organized by category.
 - [ADHD Skill](https://github.com/UditAkhourii/adhd) — Get coding agents to explore many ideas before deciding.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) — Choose specialist agents for development, design, and marketing tasks.
 - [Agent Skills](https://github.com/addyosmani/agent-skills) — Guide AI agents through spec, build, test, and ship.
+- [AI Studio by Scrolltide](https://github.com/scrolltide/ai-studio-skill) — Design websites that animate as you scroll.
 - [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) — Guide Claude Code to avoid common coding mistakes.
 - [Anthropic Skills](https://github.com/anthropics/skills) — Browse Anthropic's reusable instructions for AI agents.
+- [Antialgorithm](https://github.com/mankidev/antialgorithm) — Skip Claude's average first idea for standout designs.
 - [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Find 180 security-graded video skills for coding agents.
 - [Awesome Opus 5-5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) — Viral Claude Opus videos with prompts behind them.
 - [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — Plan and build software with structured AI workflows.
@@ -38,6 +40,7 @@ Tools and projects I use, organized by category.
 - [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) — Make viral animated story shorts with Claude Code.
 - [Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase) — Hand-painted cartoon animation starter kit for Claude.
 - [Claude Shorts](https://github.com/AgriciDaniel/claude-shorts) — Turn long videos into captioned vertical Shorts automatically.
+- [Claude Shorts Skills](https://github.com/fahnjazz/claude-shorts-skills) — Animate a full 3D cartoon from a story idea.
 - [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) — Break projects into tasks and run them with Claude Code.
 - [Claudeception](https://github.com/blader/Claudeception) — Turn lessons from coding sessions into reusable skills.
 - [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) — Let Claude and Codex review plans before building.
@@ -76,12 +79,14 @@ Tools and projects I use, organized by category.
 - [Skills Janitor](https://github.com/khendzel/skills-janitor) — Swipe through Claude Code skills, delete unused ones fast.
 - [SkillSpector](https://github.com/nvidia/skillspector) — Scan agent skills for security risks before installing them. · recommended ×2
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) — Scan MCP servers and skills for prompt injection risks.
+- [Sprite Stacking](https://github.com/danielwh2/sprite-stacking) — Stack pixel art views into a spinnable 3D sprite.
 - [Stitch Skills](https://github.com/google-labs-code/stitch-skills) — Use Google Stitch designs in coding agents via official skills.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) — Enhance Claude Code with specialized commands and workflows.
 - [Superpowers](https://github.com/obra/superpowers) — Give your coding agent a senior engineer's workflow with subagents. · recommended ×2
 - [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) — Give Claude Code current, verified Three.js knowledge.
 - [Unslop](https://github.com/heydamir/unslop) — Turn AI-looking app UI into a designed interface.
 - [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) — Cinematic product promos with Remotion and shot recipes.
+- [Visualize](https://github.com/Aaryan1524/Visualize) — Turn one line into an interactive 3D model explanation.
 
 ### Agent Memory & Context
 
