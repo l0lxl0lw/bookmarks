@@ -99,6 +99,7 @@ Tools and projects I use, organized by category.
 - [Agentic](https://github.com/Cluster444/agentic) — Organize project context for OpenCode workflows.
 - [billion-context](https://github.com/ranxianglei/billion-context) — Compress conversation history to keep coding agents running longer.
 - [Claude Mem](https://github.com/thedotmack/claude-mem) — Carry useful context from past sessions into future ones.
+- [Context Mode](https://github.com/mksglu/context-mode) — Keep tool output out of your coding agent's context.
 - [Context7](https://github.com/upstash/context7) — Give coding agents up-to-date library documentation.
 - [Hindsight](https://github.com/hindsightai/hindsight) — Searchable long-term memory for AI agents across sessions.
 - [QMD Skill](https://github.com/levineam/qmd-skill) — Teach agents to search Markdown files with QMD.
