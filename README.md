@@ -15,20 +15,20 @@ Tools and projects I use, organized by category.
 | [FreeHand](https://github.com/microsoft/FreeHand) | Microsoft Research coding agent using only a shell and short prompt. |  | 2 |
 | [Goose](https://github.com/aaif-goose/goose) | Use AI to install, edit, run, and test code. |  | 1 |
 | [Heard](https://github.com/heardlabs/heard) | Hear spoken summaries when coding agents finish, fail, or need approval. |  | 1 |
-| [Herdr](https://herdr.dev/) | Run coding agents that keep working after closing the app. |  | 1 |
+| [Herdr](https://herdr.dev/) | Run coding agents that keep working after closing the app. | good if you have cloud but lacks phone handoff/browser/bot functionality | 1 |
 | [jcode](https://github.com/1jehuang/jcode) | Fast Rust coding agent harness for parallel multi-agent workflows. |  | 1 |
 | [OpenCode](https://github.com/anomalyco/opencode) | Write code with an open-source AI agent. |  | 1 |
 | [OpenDevin](https://github.com/OpenDevin/OpenDevin) | Run an open platform of AI software-engineer agents. |  | 1 |
 | [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) | Let AI run code on your computer to complete tasks. |  | 1 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Chat with a team of AI agents, each with its own computer. |  | 2 |
-| [Orca](https://github.com/stablyai/orca) | Run multiple coding agents in one workspace. |  | 2 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Chat with a team of AI agents, each with its own computer. | sandwiched between grokbot and orca not really my use case | 2 |
+| [Orca](https://github.com/stablyai/orca) | Run multiple coding agents in one workspace. | can't say enough good things, especially with bots addition | 2 |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Control Claude Code and other agents from your phone. |  | 2 |
 
 ### Agent Skills & Workflows
 
 | Name | Description | My take | Recommended |
 | --- | --- | --- | --- |
-| [ADHD Skill](https://github.com/UditAkhourii/adhd) | Get coding agents to explore many ideas before deciding. |  | 1 |
+| [ADHD Skill](https://github.com/UditAkhourii/adhd) | Get coding agents to explore many ideas before deciding. | very useful | 1 |
 | [Agency Agents](https://github.com/msitarzewski/agency-agents) | Choose specialist agents for development, design, and marketing tasks. |  | 1 |
 | [Agent Skills](https://github.com/addyosmani/agent-skills) | Guide AI agents through spec, build, test, and ship. |  | 1 |
 | [AI Studio by Scrolltide](https://github.com/scrolltide/ai-studio-skill) | Design websites that animate as you scroll. |  | 1 |
