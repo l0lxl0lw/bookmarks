@@ -21,7 +21,7 @@ Tools and projects I use, organized by category.
 | [OpenDevin](https://github.com/OpenDevin/OpenDevin) | Run an open platform of AI software-engineer agents. |  | 1 |
 | [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) | Let AI run code on your computer to complete tasks. |  | 1 |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Chat with a team of AI agents, each with its own computer. | sandwiched between grokbot and orca not really my use case | 2 |
-| [Orca](https://github.com/stablyai/orca) | Run multiple coding agents in one workspace. | can't say enough good things, especially with bots addition | 2 |
+| [Orca](https://github.com/stablyai/orca) | Run multiple coding agents in one workspace. | can't say enough good things, especially with bots addition | 3 |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Control Claude Code and other agents from your phone. |  | 2 |
 
 ### Agent Skills & Workflows
@@ -227,7 +227,7 @@ Tools and projects I use, organized by category.
 | [AI Design Skills](https://github.com/elayadesign/ai-design-skills) | Guide coding agents to build landing pages and Figma designs. |  | 1 |
 | [Archify](https://github.com/tt-a1i/archify) | Turn ideas and code into interactive diagrams. |  | 1 |
 | [Astryx](https://github.com/meta/astryx) | Build interfaces with Meta's customizable, agent-ready design system. |  | 2 |
-| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | Give coding agents design guides inspired by popular brands. |  | 2 |
+| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | Give coding agents design guides inspired by popular brands. |  | 3 |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Draw clean editorial diagrams as HTML and SVG. | really like it, use it | 3 |
 | [draw.io](https://github.com/jgraph/drawio) | Create and edit diagrams in your browser. |  | 1 |
 | [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | Teach coding agents animation and design judgment. |  | 1 |
@@ -236,6 +236,7 @@ Tools and projects I use, organized by category.
 | [Humanizer](https://github.com/blader/humanizer) | Rewrite text to remove common signs of AI writing. |  | 2 |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Guide coding agents to create better user interfaces. |  | 1 |
 | [OpenDesign](https://github.com/nexu-io/open-design) | Create and refine prototypes with AI agents and your team. |  | 1 |
+| [OpenUI](https://github.com/thesysdev/openui) | Build generative user interfaces with an open standard. |  | 1 |
 | [PPT Master](https://github.com/hugohe3/ppt-master) | Turn documents into native editable PowerPoint decks. |  | 2 |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Guide coding agents to design websites and app screens. |  | 1 |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Give agents design rules for polished interfaces. |  | 1 |
@@ -379,10 +380,10 @@ Tools and projects I use, organized by category.
 | --- | --- | --- | --- |
 | [BitNet](https://github.com/microsoft/BitNet) | Run 1-bit language models with an optimized inference framework. |  | 1 |
 | [DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Run DeepSeek models fast at large scale. |  | 1 |
-| [Magnitude](https://github.com/magnitudedev/magnitude) | Run large open AI models locally on your own hardware. |  | 1 |
+| [Magnitude](https://github.com/magnitudedev/magnitude) | Run large open AI models locally on your own hardware. |  | 2 |
 | [MiniMind](https://github.com/jingyaogong/minimind) | Train a tiny ChatGPT-style model from scratch in hours. |  | 1 |
 | [Ollama](https://github.com/ollama/ollama) | Run AI models like DeepSeek and Qwen on your own laptop. |  | 1 |
-| [Strata](https://github.com/Niko1221/Strata) | Run large AI models on small GPUs and 16GB Macs. |  | 1 |
+| [Strata](https://github.com/Niko1221/Strata) | Run large AI models on small GPUs and 16GB Macs. |  | 2 |
 
 ## Learning & Reference
 
