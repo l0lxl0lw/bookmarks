@@ -181,10 +181,12 @@ Tools and projects I use, organized by category.
 | Name | Description | My take | Recommended |
 | --- | --- | --- | --- |
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | Give AI agents a Linux desktop to complete tasks. |  | 1 |
+| [Freefall](https://github.com/walidboulanouar/freefall) | Open-source Skydive alternative: voice and screen agent for macOS, any model. |  | 1 |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Automate tasks with an agent that remembers past work. |  | 1 |
 | [Hermes Claude Auth](https://github.com/kristianvast/hermes-claude-auth) | Patch Hermes to bypass Claude Code OAuth client restrictions. |  | 1 |
 | [IronClaw](https://github.com/nearai/ironclaw) | Run an extensible AI assistant focused on privacy and security. |  | 1 |
 | [Nod](https://github.com/n8n-io/nod) | Free AI assistant that handles inbox, calendar, and errands. |  | 1 |
+| [Opensky](https://github.com/saadkamal/opensky) | Open-source Skydive alternative for Mac, Windows, Linux; voice desktop control. |  | 1 |
 | [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | Free voice assistant for your PC built on OpenJarvis. |  | 1 |
 | [ULTRON](https://github.com/FatihMakes/Mark-LVIII) | FatihMakes Mark LVIII local voice assistant controlling your computer. |  | 1 |
 
