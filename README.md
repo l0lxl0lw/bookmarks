@@ -236,6 +236,7 @@ Tools and projects I use, organized by category.
 | [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | Teach coding agents animation and design judgment. |  | 1 |
 | [Hairline](https://github.com/lucasmarkes/hairline) | Add interactive isometric line animations to websites. |  | 1 |
 | [Hallmark](https://github.com/Nutlope/hallmark) | Guide coding agents to design pages that avoid AI-generated looks. |  | 1 |
+| [Hire Your McK](https://github.com/brianlee0113/hire-your-mck) | Claude skill for McKinsey-style decks, sourced editable charts. |  | 1 |
 | [Humanizer](https://github.com/blader/humanizer) | Rewrite text to remove common signs of AI writing. |  | 2 |
 | [Impeccable](https://github.com/pbakaus/impeccable) | Guide coding agents to create better user interfaces. |  | 1 |
 | [OpenDesign](https://github.com/nexu-io/open-design) | Create and refine prototypes with AI agents and your team. |  | 1 |
