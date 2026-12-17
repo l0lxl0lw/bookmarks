@@ -259,6 +259,7 @@ Tools and projects I use, organized by category.
 | [CadQuery](https://github.com/CadQuery/cadquery) | Build parametric 3D CAD models with Python scripts. |  | 1 |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | Turn text into voiceovers with open-source speech models. |  | 2 |
 | [ComfyUI MCP](https://github.com/Comfy-Org/comfy-mcp) | Run local ComfyUI image and video workflows from agents. |  | 1 |
+| [ContentSkills](https://github.com/blotato/contentskills) | Agent skills to storyboard, edit, and post short videos locally. |  | 1 |
 | [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) | Automate DaVinci Resolve timelines and renders over MCP. |  | 1 |
 | [Diffusion Studio](https://github.com/diffusionstudio/core) | Developer-first video engine with an MCP server. |  | 1 |
 | [Drei](https://github.com/pmndrs/drei) | Add ready-made helpers for React Three Fiber scenes. |  | 1 |
