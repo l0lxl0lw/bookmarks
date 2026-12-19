@@ -251,7 +251,8 @@ Tools and projects I use, organized by category.
 
 | Name | Description | My take | Recommended |
 | --- | --- | --- | --- |
-| [Anime.js](https://github.com/juliangarnier/anime) | Lightweight engine for CSS, SVG and DOM animation with staggering. |  | 1 |
+| [AffectUI](https://github.com/flohoeller/affectui) | Animated React components for AI agent interfaces and approvals. |  | 1 |
+| [Anime.js](https://github.com/juliangarnier/anime) | Lightweight engine for CSS, SVG and DOM animation with staggering. |  | 2 |
 | [Auto-Editor](https://github.com/WyattBlue/auto-editor) | Strip silence and pauses from talking-head footage automatically. |  | 1 |
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) | Cut long videos into captioned Shorts locally, no subscription. |  | 2 |
 | [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Build web games and 3D scenes with JavaScript. |  | 2 |
@@ -271,7 +272,7 @@ Tools and projects I use, organized by category.
 | [FreeMoCap](https://github.com/freemocap/freemocap) | Capture human motion from ordinary cameras without markers or suits. |  | 1 |
 | [Friction](https://github.com/friction2d/friction) | Create vector and raster motion graphics for web and video. |  | 1 |
 | [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) | Replace video subjects with AI while preserving original audio. |  | 1 |
-| [gifenc](https://github.com/mattdesl/gifenc) | Fast GIF encoder in JavaScript for exporting your animations. |  | 1 |
+| [gifenc](https://github.com/mattdesl/gifenc) | Fast GIF encoder in JavaScript for exporting your animations. |  | 2 |
 | [Godot](https://github.com/godotengine/godot) | Open-source 2D and 3D game engine with a built-in animation player. |  | 1 |
 | [Handy](https://github.com/cjpais/Handy) | Free open-source dictation app that runs speech-to-text locally. | really like it, using it | 1 |
 | [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Turn a single photo into a detailed 3D model. |  | 1 |
@@ -280,27 +281,27 @@ Tools and projects I use, organized by category.
 | [Instant Meshes](https://github.com/wjakob/instant-meshes) | Turn dense triangle meshes into clean quad meshes automatically. |  | 1 |
 | [Jolt Physics](https://github.com/jrouwe/JoltPhysics) | Simulate rigid-body physics and collisions in games and VR. |  | 1 |
 | [Kokoro TTS MCP](https://github.com/mberg/kokoro-tts-mcp) | Local text-to-speech for agents via the Kokoro model. |  | 1 |
-| [Konva](https://github.com/konvajs/konva) | Canvas framework for draggable, layered, interactive shapes. |  | 1 |
+| [Konva](https://github.com/konvajs/konva) | Canvas framework for draggable, layered, interactive shapes. |  | 2 |
 | [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Create animated films in reusable visual styles with coding agents. |  | 1 |
 | [librosa](https://github.com/librosa/librosa) | Python library for audio and music analysis. |  | 1 |
-| [Lottie](https://github.com/airbnb/lottie-web) | Plays After Effects animations on the web from exported JSON. |  | 1 |
+| [Lottie](https://github.com/airbnb/lottie-web) | Plays After Effects animations on the web from exported JSON. |  | 2 |
 | [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Generate AI video locally with Lightricks LTX models. |  | 1 |
-| [Lume](https://github.com/lume/lume) | Build 2D and 3D graphics as HTML elements, via CSS3D or WebGL. |  | 1 |
+| [Lume](https://github.com/lume/lume) | Build 2D and 3D graphics as HTML elements, via CSS3D or WebGL. |  | 2 |
 | [Manifold](https://github.com/elalish/manifold) | Build solid 3D meshes with reliable Boolean operations. |  | 1 |
-| [Manim](https://github.com/ManimCommunity/manim) | The Python engine behind 3Blue1Brown-style math animations. |  | 1 |
+| [Manim](https://github.com/ManimCommunity/manim) | The Python engine behind 3Blue1Brown-style math animations. |  | 2 |
 | [MapAnything](https://github.com/facebookresearch/map-anything) | Turn photos or video into a full 3D scene. |  | 1 |
 | [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | Share rich material and look-development data between 3D apps. |  | 1 |
 | [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | Let Claude build and control 3D scenes in Blender. |  | 2 |
 | [MeshLab](https://github.com/cnr-isti-vclab/meshlab) | Edit, clean, and repair large 3D triangle meshes. |  | 1 |
 | [Meshroom](https://github.com/alicevision/Meshroom) | Turn photos into detailed 3D models with photogrammetry. |  | 1 |
 | [Mimvox](https://github.com/tarpetos/mimvox) | Clone your voice locally and speak text in sixty languages. |  | 1 |
-| [Motion](https://github.com/motiondivision/motion) | Animate React, JavaScript, and Vue with springs and gestures. |  | 2 |
-| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code explainer animations in TypeScript with a live preview editor. |  | 1 |
+| [Motion](https://github.com/motiondivision/motion) | Animate React, JavaScript, and Vue with springs and gestures. |  | 3 |
+| [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Code explainer animations in TypeScript with a live preview editor. |  | 2 |
 | [motiscope](https://github.com/KumarSashank/motiscope) | Recreate web animations from a screen recording. |  | 1 |
 | [My Voice](https://github.com/elwaleedg/my-voice) | Learn your personal writing style from your edits. |  | 1 |
 | [Natron](https://github.com/NatronGitHub/Natron) | Composite visual effects with a node-based open-source workflow. |  | 1 |
 | [Nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | Create 3D scenes from photos with neural radiance fields. |  | 1 |
-| [Ola](https://github.com/franciscop/ola) | Transitions numbers smoothly over time instead of jumping. |  | 1 |
+| [Ola](https://github.com/franciscop/ola) | Transitions numbers smoothly over time instead of jumping. |  | 2 |
 | [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) | Generate images and videos in a self-hosted studio. |  | 2 |
 | [Open3D](https://github.com/isl-org/Open3D) | Process and visualize 3D data in C++ and Python. |  | 1 |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source video editor for web and desktop, CapCut alternative. |  | 1 |
@@ -321,17 +322,17 @@ Tools and projects I use, organized by category.
 | [React Three Fiber](https://github.com/pmndrs/react-three-fiber) | Render Three.js scenes with React components. |  | 1 |
 | [React Three Rapier](https://github.com/pmndrs/react-three-rapier) | Add real physics to React Three Fiber scenes. |  | 1 |
 | [Remotion](https://github.com/remotion-dev/remotion) | Create videos programmatically with React. |  | 1 |
-| [Remotion Skills](https://github.com/remotion-dev/skills) | Teach coding agents how to build Remotion videos. |  | 3 |
+| [Remotion Skills](https://github.com/remotion-dev/skills) | Teach coding agents how to build Remotion videos. |  | 4 |
 | [Replicad](https://github.com/sgenoud/replicad) | Build 3D CAD models with code in the browser. |  | 1 |
 | [Rescript](https://github.com/wassgha/rescript) | Cut video and audio offline by editing the transcript. |  | 1 |
 | [Sculta](https://github.com/wrong-nebula/sculta) | 1.7MB headless 3D modeling engine built for AI agents. |  | 2 |
-| [Shifty](https://github.com/jeremyckahn/shifty) | Fast, tiny tweening engine with custom easing curves. |  | 1 |
+| [Shifty](https://github.com/jeremyckahn/shifty) | Fast, tiny tweening engine with custom easing curves. |  | 2 |
 | [SVG.js](https://github.com/svgdotjs/svg.js) | Manipulate and animate SVG graphics directly in the browser. |  | 1 |
 | [Synfig Studio](https://github.com/synfig/synfig) | Animate 2D films without drawing every frame by hand. |  | 1 |
 | [Theatre.js](https://github.com/theatre-js/theatre) | Keyframe animation studio for Three.js, React, and SVG. |  | 2 |
 | [Three.js](https://github.com/mrdoob/three.js) | Build real-time 3D graphics for the web. |  | 3 |
-| [TweenJS](https://github.com/CreateJS/TweenJS) | Chainable tweens for any property, from the CreateJS suite. |  | 1 |
-| [Two.js](https://github.com/jonobr1/two.js) | One 2D drawing API that renders to SVG, Canvas or WebGL. |  | 1 |
+| [TweenJS](https://github.com/CreateJS/TweenJS) | Chainable tweens for any property, from the CreateJS suite. |  | 2 |
+| [Two.js](https://github.com/jonobr1/two.js) | One 2D drawing API that renders to SVG, Canvas or WebGL. |  | 2 |
 | [UniRig](https://github.com/VAST-AI-Research/UniRig) | Add a skeleton to 3D models for posing and animation. |  | 1 |
 | [Voicebox](https://github.com/jamiepine/voicebox) | Clone voices, dictate text, and create AI speech. |  | 1 |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Clone voices and dub videos on your own computer. |  | 2 |
