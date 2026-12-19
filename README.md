@@ -267,6 +267,7 @@ Tools and projects I use, organized by category.
 | [Drei](https://github.com/pmndrs/drei) | Add ready-made helpers for React Three Fiber scenes. |  | 1 |
 | [earshot](https://github.com/Leonxlnx/earshot) | Let coding agents analyze, review, and create sound locally. |  | 1 |
 | [Effekseer](https://github.com/effekseer/Effekseer) | Design particle effects like explosions and fire for games. |  | 1 |
+| [Explainer Video](https://github.com/doorlessai/explainer-video) | One prompt to 1080p explainer videos in 132 coded styles. |  | 1 |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Transcribe speech into captions four times faster than Whisper. |  | 1 |
 | [Filament](https://github.com/google/filament) | Render realistic 3D graphics on phones, desktops, and the web. |  | 1 |
 | [FreeMoCap](https://github.com/freemocap/freemocap) | Capture human motion from ordinary cameras without markers or suits. |  | 1 |
