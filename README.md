@@ -37,14 +37,14 @@ Tools and projects I use, organized by category.
 | [Antialgorithm](https://github.com/mankidev/antialgorithm) | Skip Claude's average first idea for standout designs. |  | 1 |
 | [Antislop Docs](https://github.com/jhuse25/anti-slop-design-skills) | Structure documents so they never read AI-generated. |  | 1 |
 | [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) | Find 180 security-graded video skills for coding agents. |  | 1 |
-| [Awesome Opus 5-5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Viral Claude Opus videos with prompts behind them. |  | 1 |
+| [Awesome Opus 5-5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Viral Claude Opus videos with prompts behind them. |  | 2 |
 | [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Plan and build software with structured AI workflows. |  | 1 |
 | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn any book into a structured agent skill with chapters. |  | 1 |
 | [Caveman](https://github.com/JuliusBrussee/caveman) | Reduce agent response length with stripped-down language. |  | 1 |
 | [Check Citations](https://github.com/PHY041/claude-skill-citation-checker) | Verify citations exist and actually support your claims. |  | 1 |
 | [Claude Ads](https://github.com/AgriciDaniel/claude-ads) | Manage and audit ad campaigns across 12 platforms. |  | 1 |
 | [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Make viral animated story shorts with Claude Code. |  | 1 |
-| [Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase) | Hand-painted cartoon animation starter kit for Claude. |  | 1 |
+| [Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase) | Hand-painted cartoon animation starter kit for Claude. |  | 2 |
 | [Claude Shorts](https://github.com/AgriciDaniel/claude-shorts) | Turn long videos into captioned vertical Shorts automatically. |  | 1 |
 | [Claude Shorts Skills](https://github.com/fahnjazz/claude-shorts-skills) | Animate a full 3D cartoon from a story idea. |  | 1 |
 | [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) | Break projects into tasks and run them with Claude Code. |  | 1 |
@@ -71,7 +71,7 @@ Tools and projects I use, organized by category.
 | [Open Lovable](https://github.com/firecrawl/open-lovable) | Clone any website into a modern React app. |  | 1 |
 | [OpenMotion](https://github.com/nexu-io/openmotion) | Reverse-engineer any video into editable motion graphics. |  | 3 |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Define what to build before asking AI to code. |  | 1 |
-| [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) | Copy-ready prompts for Claude code-rendered videos. |  | 1 |
+| [Opus Video Prompts](https://github.com/joeseesun/opus-video-prompts) | Copy-ready prompts for Claude code-rendered videos. |  | 2 |
 | [Ponytail](https://github.com/dietrichgebert/ponytail) | Guide AI agents to solve problems with less code. |  | 1 |
 | [Presentation Design Skill](https://github.com/blisse-code/presentation-design-skill) | Design slides like an editorial designer, not a template. |  | 1 |
 | [Quirón](https://github.com/illien-dev/quiron) | Measure writing against pre-ChatGPT human text traits. |  | 1 |
@@ -255,6 +255,7 @@ Tools and projects I use, organized by category.
 | [Anime.js](https://github.com/juliangarnier/anime) | Lightweight engine for CSS, SVG and DOM animation with staggering. |  | 2 |
 | [Auto-Editor](https://github.com/WyattBlue/auto-editor) | Strip silence and pauses from talking-head footage automatically. |  | 1 |
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) | Cut long videos into captioned Shorts locally, no subscription. |  | 2 |
+| [Awesome Claude 5.5 Videos](https://github.com/athemeroy/awesome-claude-5-5-videos) | 424 Claude-made videos organized by model and source. |  | 1 |
 | [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Build web games and 3D scenes with JavaScript. |  | 2 |
 | [Blender Skills](https://github.com/arjun988/blender-skills) | Teach coding agents to create 3D art in Blender. |  | 2 |
 | [Blender](https://github.com/blender/blender) | Free open-source 3D creation suite for animation. |  | 2 |
@@ -283,7 +284,7 @@ Tools and projects I use, organized by category.
 | [Jolt Physics](https://github.com/jrouwe/JoltPhysics) | Simulate rigid-body physics and collisions in games and VR. |  | 1 |
 | [Kokoro TTS MCP](https://github.com/mberg/kokoro-tts-mcp) | Local text-to-speech for agents via the Kokoro model. |  | 1 |
 | [Konva](https://github.com/konvajs/konva) | Canvas framework for draggable, layered, interactive shapes. |  | 2 |
-| [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Create animated films in reusable visual styles with coding agents. |  | 1 |
+| [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Create animated films in reusable visual styles with coding agents. |  | 2 |
 | [librosa](https://github.com/librosa/librosa) | Python library for audio and music analysis. |  | 1 |
 | [Lottie](https://github.com/airbnb/lottie-web) | Plays After Effects animations on the web from exported JSON. |  | 2 |
 | [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) | Generate AI video locally with Lightricks LTX models. |  | 1 |
@@ -294,6 +295,7 @@ Tools and projects I use, organized by category.
 | [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | Share rich material and look-development data between 3D apps. |  | 1 |
 | [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | Let Claude build and control 3D scenes in Blender. |  | 2 |
 | [MeshLab](https://github.com/cnr-isti-vclab/meshlab) | Edit, clean, and repair large 3D triangle meshes. |  | 1 |
+| [MG Styles](https://github.com/Vincentwei1021/mg-styles-15) | 15 motion design styles, one prompt each, source open. |  | 1 |
 | [Meshroom](https://github.com/alicevision/Meshroom) | Turn photos into detailed 3D models with photogrammetry. |  | 1 |
 | [Mimvox](https://github.com/tarpetos/mimvox) | Clone your voice locally and speak text in sixty languages. |  | 1 |
 | [Motion](https://github.com/motiondivision/motion) | Animate React, JavaScript, and Vue with springs and gestures. |  | 3 |
@@ -311,6 +313,8 @@ Tools and projects I use, organized by category.
 | [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | Exchange 3D scene descriptions between graphics applications. |  | 1 |
 | [OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb) | Store and process cinematic 3D volumetric data like smoke. |  | 1 |
 | [Openverse](https://github.com/wordpress/openverse) | Search openly licensed images and audio for projects. |  | 1 |
+| [PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) | Hand-painted cartoon music video source, animated by Claude. |  | 1 |
+| [pdoom-video](https://github.com/mexicat/pdoom-video) | Lyric-synced music video rendered entirely in code. |  | 1 |
 | [Pencil2D](https://github.com/pencil2d/pencil) | Draw hand-drawn 2D animation frame by frame, simply. |  | 1 |
 | [Photoshoot](https://github.com/ralksta/ComfyUI-Photoshoot) | Shoot a whole photo series of one consistent person. |  | 1 |
 | [Pixelfx](https://github.com/patch-gg/pixelfx) | 244 pixel-art effects plus a Claude Code skill. |  | 1 |
