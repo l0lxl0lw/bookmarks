@@ -33,7 +33,7 @@ Tools and projects I use, organized by category.
 | [Agent Skills](https://github.com/addyosmani/agent-skills) | Guide AI agents through spec, build, test, and ship. |  | 1 |
 | [AI Studio by Scrolltide](https://github.com/scrolltide/ai-studio-skill) | Design websites that animate as you scroll. |  | 1 |
 | [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) | Guide Claude Code to avoid common coding mistakes. |  | 1 |
-| [Anthropic Skills](https://github.com/anthropics/skills) | Browse Anthropic's reusable instructions for AI agents. |  | 1 |
+| [Anthropic Skills](https://github.com/anthropics/skills) | Browse Anthropic's reusable instructions for AI agents. |  | 2 |
 | [Antialgorithm](https://github.com/mankidev/antialgorithm) | Skip Claude's average first idea for standout designs. |  | 1 |
 | [Antislop Docs](https://github.com/jhuse25/anti-slop-design-skills) | Structure documents so they never read AI-generated. |  | 1 |
 | [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) | Find 180 security-graded video skills for coding agents. |  | 1 |
@@ -45,6 +45,7 @@ Tools and projects I use, organized by category.
 | [Claude Ads](https://github.com/AgriciDaniel/claude-ads) | Manage and audit ad campaigns across 12 platforms. |  | 1 |
 | [Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts) | Make viral animated story shorts with Claude Code. |  | 1 |
 | [Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase) | Hand-painted cartoon animation starter kit for Claude. |  | 2 |
+| [Claude GIF Create](https://github.com/AgriciDaniel/claude-gif) | Turn ideas into programmatic GIFs rendered with Remotion. |  | 1 |
 | [Claude Shorts](https://github.com/AgriciDaniel/claude-shorts) | Turn long videos into captioned vertical Shorts automatically. |  | 1 |
 | [Claude Shorts Skills](https://github.com/fahnjazz/claude-shorts-skills) | Animate a full 3D cartoon from a story idea. |  | 1 |
 | [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) | Break projects into tasks and run them with Claude Code. |  | 1 |
@@ -52,11 +53,12 @@ Tools and projects I use, organized by category.
 | [De-Slop](https://github.com/ashleahwilson/ai-marketing-bench) | Remove empty claims and AI tells from writing. |  | 1 |
 | [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) | Let Claude and Codex review plans before building. |  | 1 |
 | [Dify](https://github.com/langgenius/dify) | Build AI workflows and apps with low-code tools. |  | 1 |
-| [ECC](https://github.com/affaan-m/ECC) | Improve coding agents with skills, memory, and development workflows. |  | 1 |
+| [ECC](https://github.com/affaan-m/ECC) | Improve coding agents with skills, memory, and development workflows. |  | 2 |
 | [Elephant-Goldfish Model](https://github.com/google/elephant-goldfish-model) | Design and review software specs with AI agents. |  | 1 |
 | [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Let coding agents cut, caption, and export video locally. |  | 2 |
 | [Get Shit Done](https://github.com/gsd-build/get-shit-done) | Plan and build software through small, clearly defined tasks. |  | 1 |
 | [Ghost Editor](https://github.com/kurbaitaev/ghost-editor) | Turn raw talking-head takes into polished captioned reels. |  | 1 |
+| [GSAP Animation](https://github.com/notedit/happy-skills) | Add GSAP timelines, text splitting, and morphing to Remotion. |  | 1 |
 | [gstack](https://github.com/garrytan/gstack) | Give Claude Code tools for planning, design, development, and review. |  | 1 |
 | [Human Review](https://github.com/petergyang/human-review) | Edit HTML and Markdown visually and send feedback to AI agents. |  | 1 |
 | [Hypit](https://github.com/hypit-ai/hypit) | Clone any viral video format with AI agents. |  | 1 |
@@ -65,6 +67,7 @@ Tools and projects I use, organized by category.
 | [Line Art Animation](https://github.com/JDhruv14/line-art-animation) | Animate line-art SVG figures that walk and react. |  | 1 |
 | [Matt Pocock's Skills](https://github.com/mattpocock/skills) | Ready-made instructions for coding agents. |  | 1 |
 | [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src) | Browser-team guidance so AI agents stop writing outdated web code. |  | 1 |
+| [Motion Graphics Skill Pack](https://github.com/charlie947/motion-graphics-skills) | Fifteen Claude Code skills for launch-grade motion graphics. |  | 1 |
 | [Motion Skills](https://github.com/iart-ai/motion-skills) | Teach coding agents to make motion graphics and animation. |  | 1 |
 | [MotionClone](https://github.com/blixvip/MotionClone) | Rebuild reference videos as editable motion-graphics projects. |  | 1 |
 | [OpenCodeReview](https://github.com/alibaba/open-code-review) | Review code diffs with an AI agent, line by line. |  | 1 |
@@ -82,6 +85,7 @@ Tools and projects I use, organized by category.
 | [rea-video](https://github.com/JuneYaooo/rea-video) | Reverse-engineer any video shot by shot to remake it. |  | 1 |
 | [Reanimate](https://github.com/NiazMorshed2007/reanimate) | Reverse-engineer any animation and rebuild it frame by frame. |  | 1 |
 | [Replica Skill](https://github.com/Jakeschincariol/replica-skill) | Rebuild apps with Claude skills for research, development, and testing. |  | 1 |
+| [Remotion Video](https://github.com/dgtldept/claude-marketing) | Produce marketing videos in Remotion with spring animation presets. |  | 1 |
 | [Rust Anything](https://github.com/erkamyaman/rust-anything) | Migrate your app to Rust and check it still behaves the same. |  | 2 |
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Guide coding agents to find and verify security vulnerabilities. |  | 2 |
 | [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Score agent skills out of 100 and test their real impact. |  | 1 |
@@ -327,7 +331,7 @@ Tools and projects I use, organized by category.
 | [React Three Fiber](https://github.com/pmndrs/react-three-fiber) | Render Three.js scenes with React components. |  | 1 |
 | [React Three Rapier](https://github.com/pmndrs/react-three-rapier) | Add real physics to React Three Fiber scenes. |  | 1 |
 | [Remotion](https://github.com/remotion-dev/remotion) | Create videos programmatically with React. |  | 1 |
-| [Remotion Skills](https://github.com/remotion-dev/skills) | Teach coding agents how to build Remotion videos. |  | 4 |
+| [Remotion Skills](https://github.com/remotion-dev/skills) | Teach coding agents how to build Remotion videos. |  | 5 |
 | [Replicad](https://github.com/sgenoud/replicad) | Build 3D CAD models with code in the browser. |  | 1 |
 | [Rescript](https://github.com/wassgha/rescript) | Cut video and audio offline by editing the transcript. |  | 1 |
 | [Sculta](https://github.com/wrong-nebula/sculta) | 1.7MB headless 3D modeling engine built for AI agents. |  | 2 |
