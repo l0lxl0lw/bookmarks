@@ -111,7 +111,7 @@ Tools and projects I use, organized by category.
 | [Claude Mem](https://github.com/thedotmack/claude-mem) | Carry useful context from past sessions into future ones. |  | 1 |
 | [Context Mode](https://github.com/mksglu/context-mode) | Keep tool output out of your coding agent's context. | highly recommend very effective | 1 |
 | [Context7](https://github.com/upstash/context7) | Give coding agents up-to-date library documentation. |  | 1 |
-| [Hindsight](https://github.com/hindsightai/hindsight) | Searchable long-term memory for AI agents across sessions. |  | 1 |
+| [Hindsight](https://github.com/hindsightai/hindsight) | Searchable long-term memory for AI agents across sessions. |  | 2 |
 | [QMD Skill](https://github.com/levineam/qmd-skill) | Teach agents to search Markdown files with QMD. |  | 1 |
 | [SAG-Wiki](https://github.com/Zleap-AI/SAG-Wiki) | Search your local files without LLM calls or embeddings. |  | 1 |
 
