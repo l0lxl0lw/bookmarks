@@ -23,6 +23,7 @@ Tools and projects I use, organized by category.
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Chat with a team of AI agents, each with its own computer. | sandwiched between grokbot and orca not really my use case | 2 |
 | [Orca](https://github.com/stablyai/orca) | Run multiple coding agents in one workspace. | can't say enough good things, especially with bots addition | 3 |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Control Claude Code and other agents from your phone. |  | 2 |
+| [TwinDesk](https://github.com/InukaAsith/TwinDesk) | Share screens, files, clipboard, mouse and keyboard across devices. |  | 1 |
 
 ### Agent Skills & Workflows
 
