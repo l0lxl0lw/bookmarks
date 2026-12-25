@@ -37,7 +37,7 @@ Tools and projects I use, organized by category.
 | [Anthropic Skills](https://github.com/anthropics/skills) | Browse Anthropic's reusable instructions for AI agents. |  | 2 |
 | [Antialgorithm](https://github.com/mankidev/antialgorithm) | Skip Claude's average first idea for standout designs. |  | 1 |
 | [Antislop Docs](https://github.com/jhuse25/anti-slop-design-skills) | Structure documents so they never read AI-generated. |  | 1 |
-| [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) | Find 180 security-graded video skills for coding agents. |  | 1 |
+| [Awesome Claude Video Skills](https://github.com/zhuyansen/awesome-claude-video-skills) | Find 180 security-graded video skills for coding agents. |  | 2 |
 | [Awesome Opus 5-5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Viral Claude Opus videos with prompts behind them. |  | 2 |
 | [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Plan and build software with structured AI workflows. |  | 1 |
 | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Turn any book into a structured agent skill with chapters. |  | 1 |
@@ -50,15 +50,16 @@ Tools and projects I use, organized by category.
 | [Claude Shorts](https://github.com/AgriciDaniel/claude-shorts) | Turn long videos into captioned vertical Shorts automatically. |  | 1 |
 | [Claude Shorts Skills](https://github.com/fahnjazz/claude-shorts-skills) | Animate a full 3D cartoon from a story idea. |  | 1 |
 | [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) | Break projects into tasks and run them with Claude Code. |  | 1 |
+| [Claude YouTube](https://github.com/AgriciDaniel/claude-youtube) | Analyze viral YouTube structure, SEO, retention, and recreate it. |  | 1 |
 | [Claudeception](https://github.com/blader/Claudeception) | Turn lessons from coding sessions into reusable skills. |  | 1 |
 | [De-Slop](https://github.com/ashleahwilson/ai-marketing-bench) | Remove empty claims and AI tells from writing. |  | 1 |
 | [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) | Let Claude and Codex review plans before building. |  | 1 |
 | [Dify](https://github.com/langgenius/dify) | Build AI workflows and apps with low-code tools. |  | 1 |
 | [ECC](https://github.com/affaan-m/ECC) | Improve coding agents with skills, memory, and development workflows. |  | 2 |
 | [Elephant-Goldfish Model](https://github.com/google/elephant-goldfish-model) | Design and review software specs with AI agents. |  | 1 |
-| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Let coding agents cut, caption, and export video locally. |  | 2 |
+| [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill) | Let coding agents cut, caption, and export video locally. |  | 3 |
 | [Get Shit Done](https://github.com/gsd-build/get-shit-done) | Plan and build software through small, clearly defined tasks. |  | 1 |
-| [Ghost Editor](https://github.com/kurbaitaev/ghost-editor) | Turn raw talking-head takes into polished captioned reels. |  | 1 |
+| [Ghost Editor](https://github.com/kurbaitaev/ghost-editor) | Turn raw talking-head takes into polished captioned reels. |  | 2 |
 | [GSAP Animation](https://github.com/notedit/happy-skills) | Add GSAP timelines, text splitting, and morphing to Remotion. |  | 1 |
 | [gstack](https://github.com/garrytan/gstack) | Give Claude Code tools for planning, design, development, and review. |  | 1 |
 | [Human Review](https://github.com/petergyang/human-review) | Edit HTML and Markdown visually and send feedback to AI agents. |  | 1 |
@@ -69,8 +70,8 @@ Tools and projects I use, organized by category.
 | [Matt Pocock's Skills](https://github.com/mattpocock/skills) | Ready-made instructions for coding agents. |  | 1 |
 | [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src) | Browser-team guidance so AI agents stop writing outdated web code. |  | 1 |
 | [Motion Graphics Skill Pack](https://github.com/charlie947/motion-graphics-skills) | Fifteen Claude Code skills for launch-grade motion graphics. |  | 1 |
-| [Motion Skills](https://github.com/iart-ai/motion-skills) | Teach coding agents to make motion graphics and animation. |  | 1 |
-| [MotionClone](https://github.com/blixvip/MotionClone) | Rebuild reference videos as editable motion-graphics projects. |  | 1 |
+| [Motion Skills](https://github.com/iart-ai/motion-skills) | Teach coding agents to make motion graphics and animation. |  | 2 |
+| [MotionClone](https://github.com/blixvip/MotionClone) | Rebuild reference videos as editable motion-graphics projects. |  | 2 |
 | [OpenCodeReview](https://github.com/alibaba/open-code-review) | Review code diffs with an AI agent, line by line. |  | 1 |
 | [Open Lovable](https://github.com/firecrawl/open-lovable) | Clone any website into a modern React app. |  | 1 |
 | [OpenMotion](https://github.com/nexu-io/openmotion) | Reverse-engineer any video into editable motion graphics. |  | 3 |
@@ -83,7 +84,7 @@ Tools and projects I use, organized by category.
 | [raea](https://github.com/shinyobjectz/raea) | Tell your AI what to make — videos, 3D, and games. |  | 1 |
 | [Ralph Claude Code](https://github.com/frankbria/ralph-claude-code) | Run Claude Code in a loop until tasks finish. |  | 1 |
 | [Ratchet](https://github.com/itsthecsguy/ratchet) | Typecheck agent skills and enforce guardrails at tool-call time. |  | 1 |
-| [rea-video](https://github.com/JuneYaooo/rea-video) | Reverse-engineer any video shot by shot to remake it. |  | 1 |
+| [rea-video](https://github.com/JuneYaooo/rea-video) | Reverse-engineer any video shot by shot to remake it. |  | 2 |
 | [Reanimate](https://github.com/NiazMorshed2007/reanimate) | Reverse-engineer any animation and rebuild it frame by frame. |  | 1 |
 | [Replica Skill](https://github.com/Jakeschincariol/replica-skill) | Rebuild apps with Claude skills for research, development, and testing. |  | 1 |
 | [Remotion Video](https://github.com/dgtldept/claude-marketing) | Produce marketing videos in Remotion with spring animation presets. |  | 1 |
@@ -98,7 +99,7 @@ Tools and projects I use, organized by category.
 | [Stitch Skills](https://github.com/google-labs-code/stitch-skills) | Use Google Stitch designs in coding agents via official skills. |  | 1 |
 | [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | Enhance Claude Code with specialized commands and workflows. |  | 1 |
 | [Superpowers](https://github.com/obra/superpowers) | Give your coding agent a senior engineer's workflow with subagents. |  | 2 |
-| [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) | Give Claude Code current, verified Three.js knowledge. |  | 1 |
+| [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) | Give Claude Code current, verified Three.js knowledge. |  | 2 |
 | [Unslop](https://github.com/heydamir/unslop) | Turn AI-looking app UI into a designed interface. |  | 1 |
 | [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) | Cinematic product promos with Remotion and shot recipes. |  | 1 |
 | [Visualize](https://github.com/Aaryan1524/Visualize) | Turn one line into an interactive 3D model explanation. |  | 1 |
@@ -283,7 +284,7 @@ Tools and projects I use, organized by category.
 | [Godot](https://github.com/godotengine/godot) | Open-source 2D and 3D game engine with a built-in animation player. |  | 1 |
 | [Handy](https://github.com/cjpais/Handy) | Free open-source dictation app that runs speech-to-text locally. | really like it, using it | 1 |
 | [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Turn a single photo into a detailed 3D model. |  | 1 |
-| [Hyperframes](https://github.com/heygen-com/hyperframes) | Turn HTML into videos with tools built for agents. |  | 5 |
+| [Hyperframes](https://github.com/heygen-com/hyperframes) | Turn HTML into videos with tools built for agents. |  | 6 |
 | [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Run an Instagram account with thirteen Claude skills. |  | 2 |
 | [Instant Meshes](https://github.com/wjakob/instant-meshes) | Turn dense triangle meshes into clean quad meshes automatically. |  | 1 |
 | [Jolt Physics](https://github.com/jrouwe/JoltPhysics) | Simulate rigid-body physics and collisions in games and VR. |  | 1 |
@@ -313,7 +314,7 @@ Tools and projects I use, organized by category.
 | [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) | Generate images and videos in a self-hosted studio. |  | 2 |
 | [Open3D](https://github.com/isl-org/Open3D) | Process and visualize 3D data in C++ and Python. |  | 1 |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source video editor for web and desktop, CapCut alternative. |  | 1 |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Turn your coding agent into a video studio. |  | 2 |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Turn your coding agent into a video studio. |  | 3 |
 | [OpenToonz](https://github.com/opentoonz/opentoonz) | Produce professional 2D animation with this open-source studio software. |  | 1 |
 | [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | Exchange 3D scene descriptions between graphics applications. |  | 1 |
 | [OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb) | Store and process cinematic 3D volumetric data like smoke. |  | 1 |
