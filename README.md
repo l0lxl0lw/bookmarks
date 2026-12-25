@@ -267,6 +267,7 @@ Tools and projects I use, organized by category.
 | [Blender](https://github.com/blender/blender) | Free open-source 3D creation suite for animation. |  | 2 |
 | [CadQuery](https://github.com/CadQuery/cadquery) | Build parametric 3D CAD models with Python scripts. |  | 1 |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | Turn text into voiceovers with open-source speech models. |  | 2 |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) | Render cinematic product launch films from code with coding agents. |  | 1 |
 | [ComfyUI MCP](https://github.com/Comfy-Org/comfy-mcp) | Run local ComfyUI image and video workflows from agents. |  | 1 |
 | [ContentSkills](https://github.com/blotato/contentskills) | Agent skills to storyboard, edit, and post short videos locally. |  | 1 |
 | [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) | Automate DaVinci Resolve timelines and renders over MCP. |  | 1 |
