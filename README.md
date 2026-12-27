@@ -29,6 +29,7 @@ Tools and projects I use, organized by category.
 
 | Name | Description | My take | Recommended |
 | --- | --- | --- | --- |
+| [100x Engineer](https://github.com/DeadInternetStudios/100x-engineer-skill) | Put coding agents through a verified engineering workflow. |  | 1 |
 | [ADHD Skill](https://github.com/UditAkhourii/adhd) | Get coding agents to explore many ideas before deciding. | very useful | 1 |
 | [Agency Agents](https://github.com/msitarzewski/agency-agents) | Choose specialist agents for development, design, and marketing tasks. |  | 1 |
 | [Agent Skills](https://github.com/addyosmani/agent-skills) | Guide AI agents through spec, build, test, and ship. |  | 1 |
