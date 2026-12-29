@@ -89,7 +89,7 @@ Tools and projects I use, organized by category.
 | [Reanimate](https://github.com/NiazMorshed2007/reanimate) | Reverse-engineer any animation and rebuild it frame by frame. |  | 1 |
 | [Replica Skill](https://github.com/Jakeschincariol/replica-skill) | Rebuild apps with Claude skills for research, development, and testing. |  | 1 |
 | [Remotion Video](https://github.com/dgtldept/claude-marketing) | Produce marketing videos in Remotion with spring animation presets. |  | 1 |
-| [Rust Anything](https://github.com/erkamyaman/rust-anything) | Migrate your app to Rust and check it still behaves the same. |  | 2 |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | Migrate your app to Rust and check it still behaves the same. |  | 3 |
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Guide coding agents to find and verify security vulnerabilities. |  | 2 |
 | [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Score agent skills out of 100 and test their real impact. |  | 1 |
 | [Skills CLI](https://github.com/vercel-labs/skills) | Install and manage agent skills across coding agents. |  | 1 |
