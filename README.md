@@ -227,6 +227,7 @@ Tools and projects I use, organized by category.
 | --- | --- | --- | --- |
 | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Research stocks, track investments, and explore financial markets. |  | 1 |
 | [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | Research any topic across Reddit, X, and YouTube. |  | 2 |
+| [SQLiteViz](https://github.com/lana-k/sqliteviz) | Query and chart SQLite, CSV and JSON data offline. |  | 1 |
 | [TimesFM](https://github.com/google-research/timesfm) | Forecast time-series data with pretrained models from Google Research. |  | 1 |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Use an AI agent to research stocks, backtest strategies, simulate trades. |  | 1 |
 
@@ -242,6 +243,7 @@ Tools and projects I use, organized by category.
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Draw clean editorial diagrams as HTML and SVG. | really like it, use it | 3 |
 | [draw.io](https://github.com/jgraph/drawio) | Create and edit diagrams in your browser. |  | 1 |
 | [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | Teach coding agents animation and design judgment. |  | 1 |
+| [Graphite](https://github.com/GraphiteEditor/Graphite) | Node-based engine for digital art and procedural design. |  | 1 |
 | [Hairline](https://github.com/lucasmarkes/hairline) | Add interactive isometric line animations to websites. |  | 1 |
 | [Hallmark](https://github.com/Nutlope/hallmark) | Guide coding agents to design pages that avoid AI-generated looks. |  | 1 |
 | [Hire Your McK](https://github.com/brianlee0113/hire-your-mck) | Claude skill for McKinsey-style decks, sourced editable charts. |  | 1 |
@@ -249,7 +251,9 @@ Tools and projects I use, organized by category.
 | [Impeccable](https://github.com/pbakaus/impeccable) | Guide coding agents to create better user interfaces. |  | 1 |
 | [OpenDesign](https://github.com/nexu-io/open-design) | Create and refine prototypes with AI agents and your team. |  | 1 |
 | [OpenUI](https://github.com/thesysdev/openui) | Build generative user interfaces with an open standard. |  | 1 |
+| [Pascal Editor](https://github.com/Mu-L/pascal-editor) | Local-first architectural editor with React Three Fiber and WebGPU. |  | 1 |
 | [PPT Master](https://github.com/hugohe3/ppt-master) | Turn documents into native editable PowerPoint decks. |  | 2 |
+| [QuickDraw](https://github.com/quickdrawjs/quickdraw) | Infinite canvas whiteboard SDK for React and JavaScript. |  | 1 |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Guide coding agents to design websites and app screens. |  | 1 |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Give agents design rules for polished interfaces. |  | 1 |
 | [unslop](https://github.com/heydamir/unslop) | Turn AI-generated-looking interfaces into designed ones. |  | 1 |
@@ -261,6 +265,7 @@ Tools and projects I use, organized by category.
 | --- | --- | --- | --- |
 | [AffectUI](https://github.com/flohoeller/affectui) | Animated React components for AI agent interfaces and approvals. |  | 1 |
 | [Anime.js](https://github.com/juliangarnier/anime) | Lightweight engine for CSS, SVG and DOM animation with staggering. |  | 2 |
+| [Animora](https://github.com/itsrajverma/animora) | Animate SVGs in the browser with keyframes and easing. |  | 1 |
 | [Auto-Editor](https://github.com/WyattBlue/auto-editor) | Strip silence and pauses from talking-head footage automatically. |  | 1 |
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) | Cut long videos into captioned Shorts locally, no subscription. |  | 2 |
 | [Awesome Claude 5.5 Videos](https://github.com/athemeroy/awesome-claude-5-5-videos) | 424 Claude-made videos organized by model and source. |  | 1 |
@@ -318,6 +323,7 @@ Tools and projects I use, organized by category.
 | [Open3D](https://github.com/isl-org/Open3D) | Process and visualize 3D data in C++ and Python. |  | 1 |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source video editor for web and desktop, CapCut alternative. |  | 1 |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Turn your coding agent into a video studio. |  | 3 |
+| [OpenScreen](https://github.com/getopenscreen/openscreen) | Free GPU-accelerated screen recorder and editor, cross-platform. |  | 1 |
 | [OpenToonz](https://github.com/opentoonz/opentoonz) | Produce professional 2D animation with this open-source studio software. |  | 1 |
 | [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | Exchange 3D scene descriptions between graphics applications. |  | 1 |
 | [OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb) | Store and process cinematic 3D volumetric data like smoke. |  | 1 |
@@ -341,10 +347,12 @@ Tools and projects I use, organized by category.
 | [Rescript](https://github.com/wassgha/rescript) | Cut video and audio offline by editing the transcript. |  | 1 |
 | [Sculta](https://github.com/wrong-nebula/sculta) | 1.7MB headless 3D modeling engine built for AI agents. |  | 2 |
 | [Shifty](https://github.com/jeremyckahn/shifty) | Fast, tiny tweening engine with custom easing curves. |  | 2 |
+| [Stem Studio](https://github.com/stem-studio/engine) | Three.js editor for 3D browser games with physics. |  | 1 |
 | [SVG.js](https://github.com/svgdotjs/svg.js) | Manipulate and animate SVG graphics directly in the browser. |  | 1 |
 | [Synfig Studio](https://github.com/synfig/synfig) | Animate 2D films without drawing every frame by hand. |  | 1 |
 | [Theatre.js](https://github.com/theatre-js/theatre) | Keyframe animation studio for Three.js, React, and SVG. |  | 2 |
 | [Three.js](https://github.com/mrdoob/three.js) | Build real-time 3D graphics for the web. |  | 3 |
+| [Tooscut](https://github.com/mohebifar/tooscut) | Local-first browser video editor powered by Rust and WebGPU. |  | 1 |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | Chainable tweens for any property, from the CreateJS suite. |  | 2 |
 | [Two.js](https://github.com/jonobr1/two.js) | One 2D drawing API that renders to SVG, Canvas or WebGL. |  | 2 |
 | [UniRig](https://github.com/VAST-AI-Research/UniRig) | Add a skeleton to 3D models for posing and animation. |  | 1 |
@@ -389,6 +397,7 @@ Tools and projects I use, organized by category.
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Hunt bugs with a Claude skill bundle for red-team work. |  | 2 |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Analyze compiled code to find how programs work. |  | 1 |
 | [Keploy](https://github.com/keploy/keploy) | Turn real API traffic into replayable tests automatically. |  | 1 |
+| [Loadline](https://github.com/kekubhai/Loadline) | Model workloads and simulate failures before production. |  | 1 |
 | [PentAGI](https://github.com/vxcontrol/pentagi) | Automate penetration testing tasks with autonomous AI agents. |  | 1 |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Red-team and evaluate LLM apps before users do. |  | 1 |
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Search 400+ sites for a username in one scan. |  | 2 |
