@@ -17,6 +17,7 @@ Tools and projects I use, organized by category.
 | [Heard](https://github.com/heardlabs/heard) | Hear spoken summaries when coding agents finish, fail, or need approval. |  | 1 |
 | [Herdr](https://herdr.dev/) | Run coding agents that keep working after closing the app. | good if you have cloud but lacks phone handoff/browser/bot functionality | 1 |
 | [jcode](https://github.com/1jehuang/jcode) | Fast Rust coding agent harness for parallel multi-agent workflows. |  | 1 |
+| [Nimbalyst](https://github.com/Nimbalyst/nimbalyst) | Run Claude Code, Codex and OpenCode agents side by side. |  | 1 |
 | [OpenCode](https://github.com/anomalyco/opencode) | Write code with an open-source AI agent. |  | 1 |
 | [OpenDevin](https://github.com/OpenDevin/OpenDevin) | Run an open platform of AI software-engineer agents. |  | 1 |
 | [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) | Let AI run code on your computer to complete tasks. |  | 1 |
