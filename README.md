@@ -287,6 +287,7 @@ Tools and projects I use, organized by category.
 | [Filament](https://github.com/google/filament) | Render realistic 3D graphics on phones, desktops, and the web. |  | 1 |
 | [FreeMoCap](https://github.com/freemocap/freemocap) | Capture human motion from ordinary cameras without markers or suits. |  | 1 |
 | [Friction](https://github.com/friction2d/friction) | Create vector and raster motion graphics for web and video. |  | 1 |
+| [GarmentCode](https://github.com/maria-korosteleva/GarmentCode) | Program parametric sewing patterns and simulate garments with physics. |  | 1 |
 | [Genjustsu](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) | Replace video subjects with AI while preserving original audio. |  | 1 |
 | [gifenc](https://github.com/mattdesl/gifenc) | Fast GIF encoder in JavaScript for exporting your animations. |  | 2 |
 | [Godot](https://github.com/godotengine/godot) | Open-source 2D and 3D game engine with a built-in animation player. |  | 1 |
@@ -307,7 +308,7 @@ Tools and projects I use, organized by category.
 | [Manim](https://github.com/ManimCommunity/manim) | The Python engine behind 3Blue1Brown-style math animations. |  | 2 |
 | [MapAnything](https://github.com/facebookresearch/map-anything) | Turn photos or video into a full 3D scene. |  | 1 |
 | [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | Share rich material and look-development data between 3D apps. |  | 1 |
-| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | Let Claude build and control 3D scenes in Blender. |  | 2 |
+| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | Let Claude build and control 3D scenes in Blender. |  | 3 |
 | [MeshLab](https://github.com/cnr-isti-vclab/meshlab) | Edit, clean, and repair large 3D triangle meshes. |  | 1 |
 | [MG Styles](https://github.com/Vincentwei1021/mg-styles-15) | 15 motion design styles, one prompt each, source open. |  | 1 |
 | [Meshroom](https://github.com/alicevision/Meshroom) | Turn photos into detailed 3D models with photogrammetry. |  | 1 |
@@ -321,6 +322,7 @@ Tools and projects I use, organized by category.
 | [Ola](https://github.com/franciscop/ola) | Transitions numbers smoothly over time instead of jumping. |  | 2 |
 | [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) | Generate images and videos in a self-hosted studio. |  | 2 |
 | [Open3D](https://github.com/isl-org/Open3D) | Process and visualize 3D data in C++ and Python. |  | 1 |
+| [OpenCV](https://github.com/opencv/opencv) | Computer vision library for image comparison and scoring renders. |  | 1 |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source video editor for web and desktop, CapCut alternative. |  | 1 |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Turn your coding agent into a video studio. |  | 3 |
 | [OpenScreen](https://github.com/getopenscreen/openscreen) | Free GPU-accelerated screen recorder and editor, cross-platform. |  | 1 |
@@ -353,9 +355,10 @@ Tools and projects I use, organized by category.
 | [Theatre.js](https://github.com/theatre-js/theatre) | Keyframe animation studio for Three.js, React, and SVG. |  | 2 |
 | [Three.js](https://github.com/mrdoob/three.js) | Build real-time 3D graphics for the web. |  | 3 |
 | [Tooscut](https://github.com/mohebifar/tooscut) | Local-first browser video editor powered by Rust and WebGPU. |  | 1 |
+| [TRELLIS](https://github.com/microsoft/TRELLIS) | Turn images into full 3D models with Microsoft AI. |  | 1 |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | Chainable tweens for any property, from the CreateJS suite. |  | 2 |
 | [Two.js](https://github.com/jonobr1/two.js) | One 2D drawing API that renders to SVG, Canvas or WebGL. |  | 2 |
-| [UniRig](https://github.com/VAST-AI-Research/UniRig) | Add a skeleton to 3D models for posing and animation. |  | 1 |
+| [UniRig](https://github.com/VAST-AI-Research/UniRig) | Add a skeleton to 3D models for posing and animation. |  | 2 |
 | [Voicebox](https://github.com/jamiepine/voicebox) | Clone voices, dictate text, and create AI speech. |  | 1 |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Clone voices and dub videos on your own computer. |  | 2 |
 | [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover) | Remove AI watermarks from content you own. |  | 1 |
