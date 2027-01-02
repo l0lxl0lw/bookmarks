@@ -399,6 +399,7 @@ Tools and projects I use, organized by category.
 | --- | --- | --- | --- |
 | [BLA](https://github.com/qybaihe/bla) | Shield shipped software from AI reverse-engineering agents. |  | 1 |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Hunt bugs with a Claude skill bundle for red-team work. |  | 2 |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red-team agent with sixteen specialist hacking agents. |  | 1 |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Analyze compiled code to find how programs work. |  | 1 |
 | [Keploy](https://github.com/keploy/keploy) | Turn real API traffic into replayable tests automatically. |  | 1 |
 | [Loadline](https://github.com/kekubhai/Loadline) | Model workloads and simulate failures before production. |  | 1 |
