@@ -258,6 +258,7 @@ Tools and projects I use, organized by category.
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Give agents design rules for polished interfaces. |  | 1 |
 | [unslop](https://github.com/heydamir/unslop) | Turn AI-generated-looking interfaces into designed ones. |  | 1 |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Find and fix AI-generated looks in apps and websites. |  | 1 |
+| [Wondel Skills](https://github.com/wondelai/skills) | Agent skills from classic books on UX, product, strategy. |  | 1 |
 
 ## Audio, Images & Video
 
